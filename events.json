@@ -1,309 +1,9 @@
 {
  "title": "서브이벤",
  "description": "보류 명단 중 인스타그램·유튜브·구글폼 관련 응모 이벤트 (네이버폼 제외), 마감일순",
- "updated_at": "2026-12-19T12:18:20+09:00",
- "count": 917,
+ "updated_at": "2026-12-20T12:28:34+09:00",
+ "count": 969,
  "events": [
-  {
-   "title": "[Zombly] 좀비약국 팔로우 이벤트",
-   "deadline": "2026-12-19",
-   "prize": "좀비약국 굿즈·커피 쿠폰 (20명)",
-   "winners": 20,
-   "announcement": "2026-12-20",
-   "announcement_date": "2026-12-20",
-   "instagram_url": "https://www.instagram.com/p/DgsSSlBzlaE/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675742"
-  },
-  {
-   "title": "[강릉여행] 강릉시 카카오톡 채널 친구 추가&댓글",
-   "deadline": "2026-12-19",
-   "prize": "스타벅스 아이스 카페 라떼 T 모바일 교환권 (20명)",
-   "winners": 20,
-   "announcement": "2026-12-22",
-   "announcement_date": "2026-12-22",
-   "instagram_url": "https://www.instagram.com/p/DgqxaHWiNxP/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675547"
-  },
-  {
-   "title": "[광주환경공단] 광주환경공단 SNS 채널 이용 만족도 조사",
-   "deadline": "2026-12-19",
-   "prize": "모바일 커피 쿠폰 (40명)",
-   "winners": 40,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/DgtPcaxhoC9/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675582"
-  },
-  {
-   "title": "[맥스웰하우스] 웰에게 더 가까이 가도 될까요?",
-   "deadline": "2026-12-19",
-   "prize": "맥스웰하우스",
-   "winners": null,
-   "announcement": "2026-12-21",
-   "announcement_date": "2026-12-21",
-   "instagram_url": "https://www.instagram.com/p/Dg60x_thdUu/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677244"
-  },
-  {
-   "title": "[삼척교육문화관] 어린이 릴스 경연대회 좋아요",
-   "deadline": "2026-12-19",
-   "prize": "네이버페이 포인트 1만원권 5명·배달의민족 모바일상품권 1만원권 5명 (총 10명)",
-   "winners": 10,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/Dgj2kQ4OJZ4/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/674471"
-  },
-  {
-   "title": "[코스맥스] 속쫀겉광 볼륨 회복 시급한 사람?????",
-   "deadline": "2026-12-19",
-   "prize": "커브드 스킨라이크 글로우 펩타이드 메쉬 쿠션 1개(색상 선택 가능) (10명)",
-   "winners": 10,
-   "announcement": "2026-12-21 개별 DM",
-   "announcement_date": "2026-12-21",
-   "instagram_url": "https://www.instagram.com/p/Dgwmw4-Ew_i/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/676289"
-  },
-  {
-   "title": "yuvent-YellowAK68 [Yellow Pebble] 프리플로우 AK68 바나나라떼+실리콘 키캡 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "프리플로우 AK68 바나나라떼 키보드 + 실리콘 키캡 (1명)",
-   "winners": 1,
-   "announcement": "2026-12-25 방식 미표기",
-   "announcement_date": "2026-12-25",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=WJIuaukioOc",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=WJIuaukioOc"
-  },
-  {
-   "title": "yuvent-보나쌤완도김 [역사 보나쌤] 완도 특산품 재래김 퀴즈 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "완도 특산품 재래김 즉석구이김",
-   "winners": null,
-   "announcement": "2026-12-20 방식 미표기",
-   "announcement_date": "2026-12-20",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=AxC4Efivyhs",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=AxC4Efivyhs"
-  },
-  {
-   "title": "yuvent-오늘의형태앱코 [오늘의 형태] 앱코 A108K 맘모스축 말차 그린 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "앱코 A108K 맘모스축 말차 그린 (1명)",
-   "winners": 1,
-   "announcement": "2026-12-21 까지 게시판",
-   "announcement_date": "2026-12-21",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=lh-0dL86Kzg",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=lh-0dL86Kzg"
-  },
-  {
-   "title": "yuvent-으른메가드림 [으른들의 취미생활] 메가드림ex MA카드 7종 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "메가드림ex MA카드 7종 (1명)",
-   "winners": 1,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=jA3sKjUrCVA",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=jA3sKjUrCVA"
-  },
-  {
-   "title": "yuvent-키린이AK68 [키린이 휘 Cecilia] 프리플로우 archon AK68 DualDial (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "프리플로우 archon AK68 DualDial 키보드 (1명)",
-   "winners": 1,
-   "announcement": "2026-12-20 방식 미표기",
-   "announcement_date": "2026-12-20",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=5y8QP2F-Iuc",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=5y8QP2F-Iuc"
-  },
-  {
-   "title": "yuvent-토이모리피카츄 [토이모리] 피카츄 가방 나눔 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "피카츄 가방 (1명)",
-   "winners": 1,
-   "announcement": "2026-12-19 커뮤니티",
-   "announcement_date": "2026-12-19",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=NRnPn7ckpiM",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=NRnPn7ckpiM"
-  },
-  {
-   "title": "yuvent-포카루퍼스트파트너 [포카루] 구독자 1,000명 퍼스트 파트너 프로모카드 (~12/19 22:00)",
-   "deadline": "2026-12-19",
-   "prize": "포켓몬 퍼스트 파트너 프로모카드 세트 (총 3명)",
-   "winners": 3,
-   "announcement": "2026-12-20 당첨 쇼츠, 당첨 시 12",
-   "announcement_date": "2026-12-20",
-   "instagram_url": null,
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://yuvent.co.kr/events/cmxkc15ug1jts01xexfs120oj"
-  },
-  {
-   "title": "쌀먹 ARIH(아리) 연말 모임 댓글 이벤트 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "ARIH 기프트 박스 10명",
-   "winners": 10,
-   "announcement": "2026-12-21",
-   "announcement_date": "2026-12-21",
-   "instagram_url": "https://www.instagram.com/p/DhB8qn-o2zF/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhB8qn-o2zF/"
-  },
-  {
-   "title": "쌀먹 [KE_JUMBOS] 모든 순간을 지나, 다시 대한항공 점보스답게 ㅣ응원 댓글 이벤트 ㅣ친애하는 소년이여 - hump back [4K] (~12",
-   "deadline": "2026-12-19",
-   "prize": "여행용 캐리어 5명",
-   "winners": 5,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=nd9nRWRVGRI",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=nd9nRWRVGRI"
-  },
-  {
-   "title": "쌀먹 [낚시에 미치다] 이 가격에 이 무게가 가능하다고? 가성비 뜰채의 끝판왕! [시청자 이벤트] (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "크레이지앵글러스 캐치프로 뜰채 총 3명",
-   "winners": 3,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=XjtKaFhGanU",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=XjtKaFhGanU"
-  },
-  {
-   "title": "쌀먹 [네이처스팜] 크리스마스 깜짝 선물 팔로우 이벤트 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "마이타민업(5명), 토라키즈 젤리(5명), 파리바게뜨 케이크(10명)",
-   "winners": 10,
-   "announcement": "2026-12-21",
-   "announcement_date": "2026-12-21",
-   "instagram_url": "https://www.instagram.com/p/Dg6U7XgCULi/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg6U7XgCULi/"
-  },
-  {
-   "title": "쌀먹 [노랑돌 Yellow Pebble] 프리플로우 AK68 키보드 나눔 이벤트 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "프리플로우 AK68 키보드(추첨 1명)",
-   "winners": 1,
-   "announcement": "2026-12-20",
-   "announcement_date": "2026-12-20",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=1pXbG9y6zQY",
-   "google_form_url": null,
-   "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B26120762&detailCategory=CATE_community892"
-  },
-  {
-   "title": "쌀먹 [몽슈] 두근두근타운 굿즈 구독자 이벤트 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "양산 + 인형 3종 세트 (+뱃지) 1명",
-   "winners": 1,
-   "announcement": "2026-12-21",
-   "announcement_date": "2026-12-21",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=Sl2gUrQaTY0",
-   "google_form_url": null,
-   "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B261207132&detailCategory=CATE_community892"
-  },
-  {
-   "title": "쌀먹 [선착순][비기철학스튜디오] 한글 이름풀이 영상 선물 선착순 10명 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "한글 이름풀이 영상 1편 선착순 10명",
-   "winners": 10,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=tKJApbXOSC8",
-   "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSd1UoVzTtFb6OFRkOmbV5zQWb7sQj0JVBhGAOcT9l7JNtVlGA/viewform",
-   "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B26120357&detailCategory=CATE_community892"
-  },
-  {
-   "title": "쌀먹 [오뽑얼] 인형뽑기 ep.25 구독자 500명 달성 기념 구독자 이벤트 (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "인형 (500명 달성 시 3인, 1000명 달성 시 10인)",
-   "winners": 1000,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=32pM4Kk6K0k",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=32pM4Kk6K0k"
-  },
-  {
-   "title": "쌀먹 [워터멜로로그 watermelo log] 크리스마스를 핑계로 선물을 뿌려 봅니다.. (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "1주년 크리스마스 선물 3명",
-   "winners": 3,
-   "announcement": "2026-12-20 18:00 커뮤니티 게시글",
-   "announcement_date": "2026-12-20",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=-7fIujg8tdc",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=-7fIujg8tdc"
-  },
-  {
-   "title": "쌀먹 [응모/체험단][오홍] 구독자 이벤트 노브 돌리면 도트가 반짝 Thinkway TAUCHE.F V3 CP (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "씽크웨이 토체프 TAUCHE.F V3 CP 키보드 1명",
-   "winners": 1,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=Ub71IwMz27M",
-   "google_form_url": "https://forms.gle/rP1Vozxw9sixhWHb7",
-   "source_url": "https://www.youtube.com/watch?v=Ub71IwMz27M"
-  },
-  {
-   "title": "쌀먹 [지몽드부부] 베트남 골프여행 한국인은 왜 하노이의 산속에 골프장을 만들었을까? 직접 경험한 피닉스CC (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "데이비드 우디치퍼(1명)·골프공 P1(3명)",
-   "winners": 3,
-   "announcement": "2026-12-21",
-   "announcement_date": "2026-12-21",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=26cMXwF7pzk",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=26cMXwF7pzk"
-  },
-  {
-   "title": "쌀먹 [해브윤 haveyun] [4~6만원대] 가성비 겨울바지 핏별로 싹 다 입어봄! (+구독자 이벤트) (~12/19)",
-   "deadline": "2026-12-19",
-   "prize": "데케트 우먼 Signature Semi Flared Jeans 총 3명",
-   "winners": 3,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=EEPB5zEQmk8",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=EEPB5zEQmk8"
-  },
   {
    "title": "[CGV] 오래오래 영화롭게 살겠습니다 -",
    "deadline": "2026-12-20",
@@ -461,18 +161,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/676218"
   },
   {
-   "title": "[VEIMIA] VEIMIA 연말 EVENT",
-   "deadline": "2026-12-20",
-   "prize": "배달의민족 상품권 2만원권 20명",
-   "winners": 20,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/Dg9AzxdBuW1/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677511"
-  },
-  {
    "title": "[강원경제자유구역청] 홍보영상 이벤트",
    "deadline": "2026-12-20",
    "prize": "맥도날드 빅맥 세트 모바일쿠폰 30명",
@@ -483,18 +171,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/677409"
-  },
-  {
-   "title": "[경기관광공사] 산타의 능력을 1가지 갖게 된다면?",
-   "deadline": "2026-12-20",
-   "prize": "투썸플레이스 떠먹는 화이트 스초생 + 아메리카노 R (100명)",
-   "winners": 100,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/Dgy_cHYmG-a/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/676573"
   },
   {
    "title": "[경남TV - 경상남도] 미션! 홍보해봐서블 11편",
@@ -567,18 +243,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/676310"
-  },
-  {
-   "title": "[국립항공박물관] 2026 국립항공박물관 SNS 채널 만족도 조사 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "커피쿠폰 1만원 (50명)",
-   "winners": 50,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/Dgt5Jf4jxSs/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675808"
   },
   {
    "title": "[굿리치 커리어] 2027년, 나에게 찾아올 행운은?",
@@ -857,18 +521,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/677909"
   },
   {
-   "title": "[로라애슐리코리아] Holiday Gift Week 2 FIND THE HOLIDAY GIFT",
-   "deadline": "2026-12-20",
-   "prize": "로라애슐리 양말 3족 세트 5명, 백화점 상품권 1만원권 5명",
-   "winners": 5,
-   "announcement": "2026-12-22",
-   "announcement_date": "2026-12-22",
-   "instagram_url": "https://www.instagram.com/p/Dg7ElBDhfvW/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677305"
-  },
-  {
    "title": "[롯데] 출근 첫날 가장 먼저 해보고 싶은 일",
    "deadline": "2026-12-20",
    "prize": "세븐일레븐 모바일 상품권 5천원권 (10명)",
@@ -1085,18 +737,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/676039"
   },
   {
-   "title": "[스타벅스RTD] 신제품 후기 댓글 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "스타벅스RTD 데일리백 400명",
-   "winners": 400,
-   "announcement": "2026-12-23 개인 DM",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/DhFDzpSDAqS/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://cafe.naver.com/f-e/cafes/31205851/articles/116043"
-  },
-  {
    "title": "[스트라이덱스] 이번 크리스마스, 내 피부를 위한 선물은?",
    "deadline": "2026-12-20",
    "prize": "스트라이덱스 센서티브 패드 1개",
@@ -1167,18 +807,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/676599"
-  },
-  {
-   "title": "[에어로케이] 특가 노선 맞히기 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "올리브영 1만원 상품권 10명",
-   "winners": 10,
-   "announcement": "2026-12-21 이후 개별 DM",
-   "announcement_date": "2026-12-21",
-   "instagram_url": "https://www.instagram.com/p/DhETw69zxmA",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhETw69zxmA"
   },
   {
    "title": "[엔유씨] 추억 속 요거트 조합",
@@ -1263,18 +891,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/674945"
-  },
-  {
-   "title": "[오이스터 코리아] 오이스터 크리스마스 위시리스트 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "아웃백 기프트카드 5만원 1명, 교촌 치킨 교환권 3명, 네이버페이 5천원 50명",
-   "winners": 50,
-   "announcement": "2026-12-22 DM",
-   "announcement_date": "2026-12-22",
-   "instagram_url": "https://www.instagram.com/p/Dg6_pq6m0qP/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677404"
   },
   {
    "title": "[오케롯캐] 부탁캐요 댓글 이벤트",
@@ -1505,18 +1121,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/677878"
   },
   {
-   "title": "[참괜찮은강소기업] 2027년 취업 소망 +F",
-   "deadline": "2026-12-20",
-   "prize": "투썸플레이스 케이크 (60명)",
-   "winners": 60,
-   "announcement": "2026-12-24",
-   "announcement_date": "2026-12-24",
-   "instagram_url": "https://www.instagram.com/p/DgtWHpDkmKY/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675615"
-  },
-  {
    "title": "[천우모터스] 렉서스 천우모터스와 함께하는 크리스마스 소원 빌기 Make A Wish 이벤트",
    "deadline": "2026-12-20",
    "prize": "투썸플레이스 케이크·메가커피 모바일 금액권 (12명)",
@@ -1527,18 +1131,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/675705"
-  },
-  {
-   "title": "[청년e끌림] 2027년 나에게 가장 필요한 청년정책 선물 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "투썸플레이스 조각케이크+아메리카노 세트 (50명)",
-   "winners": 50,
-   "announcement": "2026-12-24",
-   "announcement_date": "2026-12-24",
-   "instagram_url": "https://www.instagram.com/p/DgoHAEHE0kY/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/674772"
   },
   {
    "title": "[청룡영화상/청룡시리즈어워즈] 고딩형사 무대인사 시사회 초대 이벤트",
@@ -1563,18 +1155,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/674177"
-  },
-  {
-   "title": "[충남사회적경제지원센터] 센터링·사경이을 구독 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "커피쿠폰 (200명)",
-   "winners": 200,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": null,
-   "google_form_url": "https://forms.gle/5TAZiE2XGEYKxHL36",
-   "source_url": "https://www.suto.co.kr/cpevent/676216"
   },
   {
    "title": "[충남평생교육진흥원] 고객·민원서비스 만족도 조사",
@@ -1745,18 +1325,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/676594"
   },
   {
-   "title": "[하이트진로음료] HJB 매거진 연말 어워드 베스트 콘텐츠 투표",
-   "deadline": "2026-12-20",
-   "prize": "진로토닉워터 오리지널 1 BOX (인원 미공개)",
-   "winners": null,
-   "announcement": "2026-12-24",
-   "announcement_date": "2026-12-24",
-   "instagram_url": "https://www.instagram.com/p/DgtUC0ckilM/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675602"
-  },
-  {
    "title": "[한국공항공사] 겨울철 공항 특수 차량 이름 맞히기 이벤트",
    "deadline": "2026-12-20",
    "prize": "투썸플레이스 소금 프레첼 베이글 + 아메리카노 R",
@@ -1779,42 +1347,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/677188"
-  },
-  {
-   "title": "[한국교직원공제회] 이호선의 쉼표 퀴즈 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "네이버페이 1만원권 (100명)",
-   "winners": 100,
-   "announcement": "2027-02-01",
-   "announcement_date": "2027-02-01",
-   "instagram_url": "https://www.instagram.com/p/DgpDytRj48j/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675101"
-  },
-  {
-   "title": "[한국교통안전공단] 2026 한국교통안전공단 SNS 만족도 조사 이벤트",
-   "deadline": "2026-12-20",
-   "prize": "컴포즈 아메리카노 기프티콘 200명",
-   "winners": 200,
-   "announcement": "2026-12-30 개별 안내",
-   "announcement_date": "2026-12-30",
-   "instagram_url": "https://www.instagram.com/p/DgbN4vihy8p/",
-   "youtube_url": null,
-   "google_form_url": "https://forms.gle/AYVrmojXWCR1jXyDA",
-   "source_url": "https://www.suto.co.kr/cpevent/673164"
-  },
-  {
-   "title": "[한국토지주택공사] 2026년 LH SNS, 어땠나요?",
-   "deadline": "2026-12-20",
-   "prize": "네이버페이 포인트 1만원권 (30명)",
-   "winners": 30,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/DguGsh6GCqI/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675859"
   },
   {
    "title": "[한국호야렌즈] 호야렌즈 팔로우해 아웃백권 받자",
@@ -1901,18 +1433,6 @@
    "source_url": "https://forms.gle/zs3r77PQkjYGoXc5A"
   },
   {
-   "title": "bapdodi-20261218-690 바쁜 일상 속 잠시 멈춰",
-   "deadline": "2026-12-20",
-   "prize": "네이버페이 1만원권",
-   "winners": null,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": null,
-   "google_form_url": "https://forms.gle/WasGbMWjEPuFw2nw5",
-   "source_url": "https://forms.gle/WasGbMWjEPuFw2nw5"
-  },
-  {
    "title": "bapdodi-20261218-697 나에게 2026년이란",
    "deadline": "2026-12-20",
    "prize": "캘린더50·투썸3만·공차2만·다이소1만",
@@ -1923,6 +1443,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://event.bapdodi.cloud/event/18795"
+  },
+  {
+   "title": "bapdodi-20261219-insta-160 🎄 DMIA CHRISTMAS GIFT EVENT 🎁",
+   "deadline": "2026-12-20",
+   "prize": "미확인",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19122"
   },
   {
    "title": "bapdodi-GS더프레시떡볶이대전 [GS더프레시] 떡볶이 대전 댓글 이벤트",
@@ -2057,6 +1589,30 @@
    "source_url": "https://eungcheon.com/soon"
   },
   {
+   "title": "eungcheon-20261219-1510-302 조아 나눔 이벤트",
+   "deadline": "2026-12-20",
+   "prize": "키티 눈사람 키링 1종(색상 랜덤)·6명",
+   "winners": 6,
+   "announcement": "2026-12-21 유튜브 커뮤니티 공지",
+   "announcement_date": "2026-12-21",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA/viewform?usp=header",
+   "source_url": "https://docs.google.com/forms/d/e/1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA/viewform?usp=header"
+  },
+  {
+   "title": "eungcheon-20261220-1010-189 토마토마 가위바위보(묵찌빠) 구독 댓글 이벤트",
+   "deadline": "2026-12-20",
+   "prize": "키티 애플 손난로 · 20명",
+   "winners": 20,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=IxlURLPTEzA",
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%86%A0%EB%A7%88%ED%86%A0%EB%A7%88-%EA%B0%80%EC%9C%84%EB%B0%94%EC%9C%84%EB%B3%B4-%EB%AC%B5%EC%B0%8C%EB%B9%A0-%EA%B5%AC%EB%8F%85-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-03d66a"
+  },
+  {
    "title": "freeticket-1키로탕수육 [1키로탕수육 동탄호수공원점] 삼행시 배달의민족 상품권",
    "deadline": "2026-12-20",
    "prize": "배달의민족 상품권",
@@ -2177,12 +1733,36 @@
    "source_url": "https://freeticket.co.kr"
   },
   {
+   "title": "freeticket-윤재네커피 [윤재네] 커피 기프티콘",
+   "deadline": "2026-12-20",
+   "prize": "커피 기프티콘",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
    "title": "freeticket-카슬라 [카슬라] 뷰드베리 사쉐 3종 풀세트",
    "deadline": "2026-12-20",
    "prize": "뷰드베리 사쉐 3종 풀세트",
    "winners": null,
    "announcement": "2026-12-21",
    "announcement_date": "2026-12-21",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
+   "title": "freeticket-후즈갓마이테일 [후즈갓마이테일] 웰컴 굿즈팩·후즈갓 책 1권",
+   "deadline": "2026-12-20",
+   "prize": "웰컴 굿즈팩·후즈갓 책 1권",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
@@ -2237,16 +1817,16 @@
    "source_url": "https://hanpun.xyz/e/98f3190a7b.html"
   },
   {
-   "title": "hanpun-포천시애니54화 포천시 애니메이션 54화 〈팔로우 승인을 요구합니다〉",
+   "title": "moapick-아쿠아플라넷 [아쿠아플라넷] 아쿠아플라넷 신규 입사자 안내",
    "deadline": "2026-12-20",
-   "prize": "네이버페이 포인트 쿠폰 2만 원권 40명",
-   "winners": 40,
-   "announcement": "2026-12-22",
-   "announcement_date": "2026-12-22",
+   "prize": "메가MGC커피 딸기요거트 마카롱 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-24",
+   "announcement_date": "2026-12-24",
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
-   "source_url": "https://hanpun.xyz/e/0683f83aeb.html"
+   "source_url": "https://moapick24.com/e/ev1098/"
   },
   {
    "title": "ulsan-council-santa-wish-2612 [울산광역시의회] 바르미 산타에게 소원을 말해봐 이벤트",
@@ -2259,6 +1839,18 @@
    "youtube_url": null,
    "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeKpvcBUZ6uCyyVqF9hyfx3BXm0Tv2tuOVUgz1B6Lp8fSgm6w/viewform",
    "source_url": "https://ddalkak.work/events/ulsan-council-santa-wish-2612"
+  },
+  {
+   "title": "쌀먹 [20세기소년] 가리안, 건담, 고전프라모델, 태권브이 그리고 스누피 스피커까지 어릴적 갖고 싶었던 보물들을 크리스마스 선물로 준비했습니다 (~",
+   "deadline": "2026-12-20",
+   "prize": "가리안 코팅 버전, 고전 건담, 추억의 프라모델, 스누피 블루투스 스피커, 태권브이 굿즈, 드래곤볼 관련 품목 (구독자 기증 수집품 포함)",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=hMa6v1wxIqU",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=hMa6v1wxIqU"
   },
   {
    "title": "쌀먹 [GJ대잭팟] 리센느 포토카드 드빌3 다이아 쿠폰 추첨 이벤트 (~12/20)",
@@ -2597,18 +2189,6 @@
    "source_url": "https://www.instagram.com/p/Dg2bA27ABRy/"
   },
   {
-   "title": "쌀먹 [수복헌] 1주년 기념 꽝 없는 뽑기 이벤트 (~12/20)",
-   "deadline": "2026-12-20",
-   "prize": "수복정차·수복향과 등 총 507명",
-   "winners": 507,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/Dg9BTtfBPr_/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg9BTtfBPr_/"
-  },
-  {
    "title": "쌀먹 [아방윤] 연말 크리스마스 겨울 아우터 구독자 이벤트 (~12/20)",
    "deadline": "2026-12-20",
    "prize": "영상 속 겨울 아우터 중 선택 1종 (울 핸드메이드 롱코트, 알파카 코트 등) [인원 미기재]",
@@ -2619,18 +2199,6 @@
    "youtube_url": "https://www.youtube.com/watch?v=sxTr_kROR9Y",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=sxTr_kROR9Y"
-  },
-  {
-   "title": "쌀먹 [아틀리에 글로우] 오로라 캡슐 크림 출시 기념 COLOR QUIZ (~12/20)",
-   "deadline": "2026-12-20",
-   "prize": "오로라 캡슐 크림 본품(2명), 스타벅스 제품교환권 1만원(10명) 총 12명",
-   "winners": 12,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/Dg67SFQEhmv/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg67SFQEhmv/"
   },
   {
    "title": "쌀먹 [오도키 ODOKEY] [나눔] 사무용으로 좋은 기계식 키보드 WOMIER WK98 (~12/20)",
@@ -2765,6 +2333,18 @@
    "source_url": "https://www.youtube.com/watch?v=fYyqSyEmOek"
   },
   {
+   "title": "쌀먹 [청담참치] 청담참치 크리스마스 선물 이벤트! (~12/20)",
+   "deadline": "2026-12-20",
+   "prize": "신선한 참치 증정 및 특별 특가 혜택",
+   "winners": null,
+   "announcement": "2026-12-20 크리스마스 특별 라이브 방송",
+   "announcement_date": "2026-12-20",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=p4YnKfZbsTk",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=p4YnKfZbsTk"
+  },
+  {
    "title": "쌀먹 [청주시의회] 2026년, 당신 덕분에 참 따뜻했습니다 댓글 이벤트 (~12/20)",
    "deadline": "2026-12-20",
    "prize": "파리바게뜨 케이팝 데몬 헌터스 콜라보 소다팝 케이크 (총 20명)",
@@ -2775,18 +2355,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/Dg61-_PDu-e/"
-  },
-  {
-   "title": "쌀먹 [쿠팡 로켓직구] 크리스마스 마켓 초성 퀴즈 이벤트 (~12/20)",
-   "deadline": "2026-12-20",
-   "prize": "쿠팡 캐시 교환권 1만원권 (5명)",
-   "winners": 5,
-   "announcement": "2026-12-28",
-   "announcement_date": "2026-12-28",
-   "instagram_url": "https://www.instagram.com/p/Dg9kS91khR_/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg9kS91khR_/"
   },
   {
    "title": "쌀먹 [큐브블럭 공구] 마인크래프트 자석블럭 공구 오픈 댓글 이벤트 (~12/20)",
@@ -2897,18 +2465,6 @@
    "source_url": "https://inmun360.culture.go.kr/content/636.do?mode=view&cid=2398278"
   },
   {
-   "title": "쌀먹 [한살림/제주사회적경제지원센터] 제주사회연대경제 퀴즈 이벤트 (~12/20)",
-   "deadline": "2026-12-20",
-   "prize": "밥상살림 흑우세트(15만원) 3명",
-   "winners": 3,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/Dg_XLHYE58J/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg_XLHYE58J/"
-  },
-  {
    "title": "쌀먹 노르드킨 새해 체험단 모집 (최대 100명 전원 선정) (~12/20)",
    "deadline": "2026-12-20",
    "prize": "최대 100명 전원 선정! 노르드킨 2월 새해 이벤트 패키지 (총 100명)",
@@ -2921,18 +2477,6 @@
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B261207183&detailCategory=CATE_community892"
   },
   {
-   "title": "쌀먹 부산 서구 찐 부산역사바다路 투어 리뷰 이벤트 (~12/20)",
-   "deadline": "2026-12-20",
-   "prize": "미니타일 마그넷 2종 세트",
-   "winners": null,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DgHkdLbvWZW/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B26112549&detailCategory=CATE_community892"
-  },
-  {
    "title": "쌀먹 캄스콜피오 홀리데이 기프트 이벤트 (~12/20)",
    "deadline": "2026-12-20",
    "prize": "1등 동일 제품 1+1 쿠폰 3명, 2등 30% 추가 할인 쿠폰 5명, 3등 배스킨라빈스 파인트 기프티콘 5명",
@@ -2943,6 +2487,30 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DguPMNNk2ZJ/"
+  },
+  {
+   "title": "유벤트 [밍끼록 mingkki_log] 종이 한 장으로 끝내는 2026 연말회고 문구 나눔 이벤트 (~12/20)",
+   "deadline": "2026-12-20",
+   "prize": "문구 나눔 (5명)",
+   "winners": 5,
+   "announcement": "2026-12-21 예정",
+   "announcement_date": "2026-12-21",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=va1oSGn1a_0",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=va1oSGn1a_0"
+  },
+  {
+   "title": "유벤트 [혜영이는 못말려] 빈티지 명품백 최초공개 구독자 선물 (~12/20)",
+   "deadline": "2026-12-20",
+   "prize": "루이비통 × 제프 쿤스 반 고흐 포쉐트 클러치 (1명)",
+   "winners": 1,
+   "announcement": "2026-12-22",
+   "announcement_date": "2026-12-22",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=GqLmIe9TbXQ",
+   "google_form_url": "https://forms.gle/KrEwFjEtXuAsuQr87",
+   "source_url": "https://www.youtube.com/watch?v=GqLmIe9TbXQ"
   },
   {
    "title": "이벤트하우스 11710 [서울특별시] AI 활용 우수 PPT 투표하고 상품권 받자 이벤트",
@@ -3171,18 +2739,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/677443"
-  },
-  {
-   "title": "[금융감독원] 나의 최애 겨울 간식으로 보는 금융안전 유형테스트",
-   "deadline": "2026-12-21",
-   "prize": "배달의민족 모바일상품권 5천원 40명",
-   "winners": 40,
-   "announcement": "2026-12-23 별도 발표 없이 개별 DM",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/Dg9jLe5DPII/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677603"
   },
   {
    "title": "[남다르게구석구석] 안지랑곱창골목이 유명한 이유+F",
@@ -3557,18 +3113,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/675427"
   },
   {
-   "title": "[인천광역시의회] 인천광역시의회 행정안전위원회+F",
-   "deadline": "2026-12-21",
-   "prize": "다이소 모바일 금액권 1만원 3명·메가커피 HOT 아메리카노 기프티콘 20명 (총 23명)",
-   "winners": 23,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=HjIkzDzFFtM",
-   "google_form_url": "https://forms.gle/6ebzvbNTSvkSKmLaA",
-   "source_url": "https://www.suto.co.kr/cpevent/675428"
-  },
-  {
    "title": "[인천광역시의회] 인천광역시의회 환경교통위원회+F",
    "deadline": "2026-12-21",
    "prize": "배달의민족 모바일상품권 1만원 3명·메가커피 HOT 아메리카노 기프티콘 20명 (총 23명)",
@@ -3579,18 +3123,6 @@
    "youtube_url": "https://www.youtube.com/watch?v=HSFX_P2geEo",
    "google_form_url": "https://forms.gle/mejYtuKVoU5UB1BQ8",
    "source_url": "https://www.suto.co.kr/cpevent/675425"
-  },
-  {
-   "title": "[일곡동 골목형상점가 상인회] 일곡동 트리에 소원을 걸어주세요",
-   "deadline": "2026-12-21",
-   "prize": "배스킨라빈스 1만원권 (10명)",
-   "winners": 10,
-   "announcement": "2026-12-23",
-   "announcement_date": "2026-12-23",
-   "instagram_url": "https://www.instagram.com/p/DgqzJtjkpT6/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675278"
   },
   {
    "title": "[일동후디스 하이뮨 액티브라이프] 나만의 다이어트 루틴",
@@ -3809,18 +3341,6 @@
    "source_url": "https://event.bapdodi.cloud/event/18799"
   },
   {
-   "title": "bapdodi-20261218-1222 아이엠에그 소비기한 퀴즈",
-   "deadline": "2026-12-21",
-   "prize": "현백 5만 등",
-   "winners": null,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": null,
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://event.bapdodi.cloud/event/18835"
-  },
-  {
    "title": "bapdodi-20261218-1710-1233 2026 과학한컷 EVENT ✔️국립대구과학관 이벤트 ✔️인스타그램 SNS ....",
    "deadline": "2026-12-21",
    "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 10명, 이디야커피 아메리카노 10명",
@@ -4025,6 +3545,18 @@
    "source_url": "https://eungcheon.com/soon"
   },
   {
+   "title": "eungcheon-20261218-1010-761 인구보건복지협회 참 잘했어요 나의 최애캐릭터 선택",
+   "deadline": "2026-12-21",
+   "prize": "미표기",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/soon"
+  },
+  {
    "title": "eungcheon-20261218-1010-769 테라바디코리아 경품 이벤트",
    "deadline": "2026-12-21",
    "prize": "커피 디저트 쿠폰",
@@ -4049,18 +3581,6 @@
    "source_url": "https://eungcheon.com/soon"
   },
   {
-   "title": "eungcheon-20261219-1010-547 삼성웰스토리 저메추 GIF 댓글 이벤트",
-   "deadline": "2026-12-21",
-   "prize": "배달의민족 5천원권·10명",
-   "winners": 10,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/Dg63i8EAATg/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg63i8EAATg/"
-  },
-  {
    "title": "eungcheon-20261219-1010-636 중국남방항공 경품 이벤트",
    "deadline": "2026-12-21",
    "prize": "커피 쿠폰·인원 미표기(원문 요약 30명)",
@@ -4073,16 +3593,16 @@
    "source_url": "https://www.instagram.com/p/DhABNwLD3Ln/"
   },
   {
-   "title": "eungcheon-20261219-1010-642 한국건강관리협회 경품 이벤트",
+   "title": "eungcheon-20261220-1010-500 DEAR. 전자랜드 SANTA 소원 댓글 이벤트",
    "deadline": "2026-12-21",
-   "prize": "공차 상품권·인원 미표기",
-   "winners": null,
+   "prize": "BHC 뿌링클+콜라 1.25L · 12명",
+   "winners": 12,
    "announcement": null,
    "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DhAOTmFhV1x/",
+   "instagram_url": "https://www.instagram.com/p/Dg_X4gkBZ4d/",
    "youtube_url": null,
    "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhAOTmFhV1x/"
+   "source_url": "https://eungcheon.com/event/DEAR-%EC%A0%84%EC%9E%90%EB%9E%9C%EB%93%9C-SANTA-%EC%86%8C%EC%9B%90-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-8d9a8e"
   },
   {
    "title": "freeticket-Rovessy [Rovessy] 페탈 PDRN 프라이머 30ml",
@@ -4091,6 +3611,18 @@
    "winners": null,
    "announcement": "2026-12-22 개별 DM",
    "announcement_date": "2026-12-22",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
+   "title": "freeticket-귤5kg댓글 [주최 미상] 맛있는 귤 5kg 박스",
+   "deadline": "2026-12-21",
+   "prize": "맛있는 귤 5kg 박스",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
@@ -4115,6 +3647,18 @@
    "winners": null,
    "announcement": "2026-12-24",
    "announcement_date": "2026-12-24",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
+   "title": "freeticket-마더스콘비눗방울 [마더스콘] 마더스콘 비눗방울",
+   "deadline": "2026-12-21",
+   "prize": "마더스콘 비눗방울",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
@@ -4193,6 +3737,18 @@
    "source_url": "https://hanpun.xyz/e/6b951c3ec1.html"
   },
   {
+   "title": "hanpun-힌스홀리데이기프트 힌스 홀리데이 기프트 댓글 이벤트",
+   "deadline": "2026-12-21",
+   "prize": "홀리데이 오너먼트 3종 세트 (5명)",
+   "winners": 5,
+   "announcement": "2026-12-22 개별 DM, dup_check SUSPECT exit 2 별개 건",
+   "announcement_date": "2026-12-22",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/fd241a5e70.html"
+  },
+  {
    "title": "moapick-성남판교 [성남시청] [이명화X성남] 판교가 애아이만 사는(?)데가 아니었다고? (이벤트 있따)",
    "deadline": "2026-12-21",
    "prize": "커피쿠폰 (30명)",
@@ -4215,6 +3771,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://moapick24.com/e/ev1065/"
+  },
+  {
+   "title": "쌀먹 B261219126 [ARIH] 2026 ARIH AWARDS 최애 맛 투표 이벤트 (~12/21)",
+   "deadline": "2026-12-21",
+   "prize": "ARIH 기프트 박스 (모던누들 봉지면 4입, 듀얼소다 7개, 에너지드링크 7개 구성) 10명",
+   "winners": 10,
+   "announcement": "2026-12-22",
+   "announcement_date": "2026-12-22",
+   "instagram_url": "https://www.instagram.com/p/DhFYx4uD3i7/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFYx4uD3i7/"
   },
   {
    "title": "쌀먹 [Gunpla Lab 건프라 연구소] 와이퍼 돌리면 구독자 선물!! (~12/21)",
@@ -4299,18 +3867,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/Dg_fKX-mCvm/"
-  },
-  {
-   "title": "쌀먹 [리뷰노트] RE:VIEW 2026 어워즈 댓글 이벤트 (~12/21)",
-   "deadline": "2026-12-21",
-   "prize": "배달의민족 1만원권 총 10명",
-   "winners": 10,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DhExDd-kuka/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhExDd-kuka/"
   },
   {
    "title": "쌀먹 [마니커에프앤지] 쇼핑라이브 방송 날짜 맞히기 퀴즈 이벤트 (~12/21)",
@@ -4409,6 +3965,18 @@
    "source_url": "https://www.youtube.com/watch?v=AMRIUiHPj1k"
   },
   {
+   "title": "쌀먹 [알투더블유튜브] 김시영 산타가 추천하는 연말 선물 SANTA CHECK-IN 댓글 이벤트 (~12/21)",
+   "deadline": "2026-12-21",
+   "prize": "Brion cash triangle muffler (1명)",
+   "winners": 1,
+   "announcement": "2026-12-22",
+   "announcement_date": "2026-12-22",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=Jv3a9vKkvKg",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=Jv3a9vKkvKg"
+  },
+  {
    "title": "쌀먹 [엠지엔지(MZ&Z)] 배달하는 부부의 테무깡 구독자 나눔 이벤트 (~12/21)",
    "deadline": "2026-12-21",
    "prize": "테무 구매상품 나눔(인원 미표시)",
@@ -4467,6 +4035,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=tevBt_0fVMg",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=tevBt_0fVMg"
+  },
+  {
+   "title": "쌀먹 [제아룽] 깜짝 크리스마스 귤 댓글 이벤트 (~12/21)",
+   "deadline": "2026-12-21",
+   "prize": "귤 5kg 박스 (5명)",
+   "winners": 5,
+   "announcement": "2026-12-22 개별 DM 또는 대댓글 안내",
+   "announcement_date": "2026-12-22",
+   "instagram_url": "https://www.instagram.com/p/DhFxy9XzfYW/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFxy9XzfYW/"
   },
   {
    "title": "쌀먹 [제형언니] 크리스마스 연말 구독자 이벤트 하퍼스바자 쿠션 30명 (~12/21)",
@@ -4575,6 +4155,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DgFAcSgH8T6/"
+  },
+  {
+   "title": "쌀먹 [후참잘] 2026 연말결산 BEST AWARDS 올해의 최애상 투표 댓글 이벤트 (~12/21)",
+   "deadline": "2026-12-21",
+   "prize": "후참잘 허갈피 치킨 모바일 상품권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-22",
+   "announcement_date": "2026-12-22",
+   "instagram_url": "https://www.instagram.com/p/DhCZSgiRZLs/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhCZSgiRZLs/"
   },
   {
    "title": "쌀먹 디브레스 크리스마스 팔로우 이벤트 (~12/21)",
@@ -4693,7 +4285,7 @@
    "announcement_date": "2026-12-23",
    "instagram_url": null,
    "youtube_url": "https://www.youtube.com/post/UgkxAkaDn1FvRx_smIHxItLL3VwlbVmVwP4M",
-   "google_form_url": null,
+   "google_form_url": "https://forms.gle/ejXF7UcqiPTAzPMm6",
    "source_url": "https://www.suto.co.kr/cpevent/677618"
   },
   {
@@ -4743,18 +4335,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/676325"
-  },
-  {
-   "title": "[부산시 소상공인활력증진센터] [소상공인활력증진센터] 댓글 달고 부산맛집 원두커피 받아가세요!",
-   "deadline": "2026-12-22",
-   "prize": "커피맘스 원두커피 5명",
-   "winners": 5,
-   "announcement": "2026-12-24 <소상한TV> 유튜브 커뮤니티",
-   "announcement_date": "2026-12-24",
-   "instagram_url": "https://www.instagram.com/p/Dg9VtQQj6wX/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677606"
   },
   {
    "title": "[비더비] 당신을 위한 비더비 뷰티박스",
@@ -4829,6 +4409,18 @@
    "source_url": "https://www.suto.co.kr/cpevent/677498"
   },
   {
+   "title": "[서울투자진흥재단] 서울 전략산업 전망 투표 EVENT",
+   "deadline": "2026-12-22",
+   "prize": "배달의민족 상품권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-24",
+   "announcement_date": "2026-12-24",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": "https://forms.gle/q7wcTnAjvMRakC1S6",
+   "source_url": "https://www.suto.co.kr/cpevent/675633"
+  },
+  {
    "title": "[성남시 장애인권리증진센터] 온라인 장애인식개선 캠페인 수상작 감상평 댓글 달기 이벤트",
    "deadline": "2026-12-22",
    "prize": "다이소 1만원 모바일 쿠폰 85명",
@@ -4851,18 +4443,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/677593"
-  },
-  {
-   "title": "[순천시] 2026 순천시 SNS 만족도 조사",
-   "deadline": "2026-12-22",
-   "prize": "네이버페이 포인트 1만원권 250명",
-   "winners": 250,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DgtVm8YjuIt/",
-   "youtube_url": null,
-   "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
-   "source_url": "https://www.instagram.com/p/DgtVm8YjuIt/"
   },
   {
    "title": "[슈퍼투데이] 인스타그램 팔로우 이벤트",
@@ -4947,18 +4527,6 @@
    "youtube_url": "https://www.youtube.com/watch?v=1C-SCy5-7oI",
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/675510"
-  },
-  {
-   "title": "[전남광주통합특별시] 10만 구독자 달성! 케이크에 축하메시지를 넣어주세요!",
-   "deadline": "2026-12-22",
-   "prize": "기아타이거즈 선수 사인 유니폼 2명·디지털 온누리상품권 10만원 3명·3만원 10명·1만원 35명 (총 50명)",
-   "winners": 50,
-   "announcement": "2026-12-25",
-   "announcement_date": "2026-12-25",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/post/Ugkxgk2KlPswpGVoExgPykx4pJw1DwNbP9H6",
-   "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdK36K4jG4ipjC6I-aU6BwgzBwVO0ux0fyQgGVZOLxcM8HuAg/viewform",
-   "source_url": "https://www.suto.co.kr/cpevent/670562"
   },
   {
    "title": "[충청북도지속가능발전협의회] 뽀너스 다다챌린지 소망잇슈",
@@ -5117,6 +4685,18 @@
    "source_url": "https://event.bapdodi.cloud/event/18977"
   },
   {
+   "title": "bapdodi-20261219-new-175 규제합리화 퀴즈 댓글 이벤트 1탄",
+   "deadline": "2026-12-22",
+   "prize": "미확인",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19204"
+  },
+  {
    "title": "bapdodi-콘래드오키나와숙박 [콘래드 서울] 오키나와 숙박권 퀴즈 댓글 이벤트",
    "deadline": "2026-12-22",
    "prize": "힐튼 오키나와 세소코 리조트 1박 숙박권 1명",
@@ -5153,16 +4733,40 @@
    "source_url": "https://eungcheon.com/soon"
   },
   {
-   "title": "eungcheon-20261219-1010-750 한국디자인진흥원 중장기 경영목표 체계에 대한 대국민 의견수렴 설문조사",
+   "title": "eungcheon-20261219-1510-668 한국자산관리공사(캠코) 캠코 가치체계 공유도 설문조사 참여 안내",
    "deadline": "2026-12-22",
-   "prize": "경품 미표기",
-   "winners": null,
+   "prize": "투썸플레이스 쿠폰·파리바게뜨 초코 쫀득 츄러스·210명",
+   "winners": 210,
    "announcement": null,
    "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
-   "source_url": "https://eungcheon.com/soon"
+   "source_url": "https://eungcheon.com/event/%ED%95%9C%EA%B5%AD%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC%EA%B3%B5%EC%82%AC-%EC%BA%A0%EC%BD%94-%EC%BA%A0%EC%BD%94-%EA%B0%80%EC%B9%98%EC%B2%B4%EA%B3%84-%EA%B3%B5%EC%9C%A0%EB%8F%84-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC-%EC%B0%B8%EC%97%AC-%EC%95%88%EB%82%B4-372360"
+  },
+  {
+   "title": "eungcheon-20261220-1010-707 CJ그룹 요즘그거어때 EP.5 시청 소감 댓글 이벤트",
+   "deadline": "2026-12-22",
+   "prize": "퀴진케이 식사권 2인 · 5명",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=njydMz50Hh8",
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/CJ%EA%B7%B8%EB%A3%B9-%EC%9A%94%EC%A6%98%EA%B7%B8%EA%B1%B0%EC%96%B4%EB%95%8C-EP-5-%EC%8B%9C%EC%B2%AD-%EC%86%8C%EA%B0%90-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-7c5938"
+  },
+  {
+   "title": "eungcheon-20261220-1010-715 바슈롬 리뉴 이모지 힌트 제품 맞히기 엽서 이벤트",
+   "deadline": "2026-12-22",
+   "prize": "bhc 뿌링클+후라이드+치즈볼+콜라 1.25L · 5명",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": "https://www.instagram.com/reel/DhAIB35xF6u/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%B0%94%EC%88%98%EB%A1%AC-%EB%A6%AC%EB%89%B4-%EC%9D%B4%EB%AA%A8%EC%A7%80-%ED%9E%8C%ED%8A%B8-%EC%A0%9C%ED%92%88-%EB%A7%9E%ED%9E%88%EA%B8%B0-%EC%97%BD%EC%84%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-b50881"
   },
   {
    "title": "freeticket-DS트리 [DS트리] DS트리 오너먼트 장식",
@@ -5333,18 +4937,6 @@
    "source_url": "https://www.youtube.com/watch?v=oHrb3EsSFeY"
   },
   {
-   "title": "쌀먹 [다산에듀] 2027 새해 다짐 댓글 이벤트 (~12/22)",
-   "deadline": "2026-12-22",
-   "prize": "배달의민족 2만원권(3명), 투썸플레이스 아메리카노 R(10명), 다산패스 2개월 구독권(1명) 총 14명",
-   "winners": 14,
-   "announcement": "2026-12-24",
-   "announcement_date": "2026-12-24",
-   "instagram_url": "https://www.instagram.com/p/Dg9mYsHvShH/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg9mYsHvShH/"
-  },
-  {
    "title": "쌀먹 [디오디 코리아 dod korea] 2026 디오디 기발한 아이템 어워즈 BEST 8 이벤트 (~12/22)",
    "deadline": "2026-12-22",
    "prize": "캠핑장비 100만원 상당 (1명)",
@@ -5499,18 +5091,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DhDIKPPEwOY/"
-  },
-  {
-   "title": "프리티켓 #77 [순천시 홍보실 뉴미디어홍보팀] 네이버페이 포인트 1만 원권",
-   "deadline": "2026-12-22",
-   "prize": "네이버페이 포인트 1만 원권",
-   "winners": null,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/suncheonsi/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://freeticket.co.kr"
   },
   {
    "title": "[AGF & Blendy] Little Luxury December Vol.2",
@@ -5753,30 +5333,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/675932"
   },
   {
-   "title": "[홍루이젠] 크리스마스 위시리스트 댓글 이벤트",
-   "deadline": "2026-12-23",
-   "prize": "홍루이젠 모바일 쿠폰 5천원권 (10명)",
-   "winners": 10,
-   "announcement": "2026-12-30",
-   "announcement_date": "2026-12-30",
-   "instagram_url": "https://www.instagram.com/p/Dgrow39hdRc/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/675493"
-  },
-  {
-   "title": "[화성시] 2026 화성시 유튜브 채널 만족도조사 이벤트",
-   "deadline": "2026-12-23",
-   "prize": "기프티콘 50명",
-   "winners": 50,
-   "announcement": "2026-12-25",
-   "announcement_date": "2026-12-25",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/post/UgkxjoPn8HW3Am8pGoxr1iPCcYZGgit8VuL7",
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677541"
-  },
-  {
    "title": "bapdodi-20261218-1709 2026년 나의 소비 유형은 무엇일까요?",
    "deadline": "2026-12-23",
    "prize": "NH포인트 2만P·투썸 2만원권",
@@ -5823,6 +5379,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://event.bapdodi.cloud/event/18766"
+  },
+  {
+   "title": "bapdodi-20261219-1710-youtube-155 🎄 2026 TS 연말결산 이벤트: 베스트 콘텐츠를 뽑아주세요 🎄",
+   "deadline": "2026-12-23",
+   "prize": "교촌치킨 반반+콜라, 배달의민족 1만 원권, 메가커피 아이스 아메리카노",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19777"
   },
   {
    "title": "bapdodi-LKK이벤트 [LKK코리아] 인스타그램 이벤트",
@@ -5885,6 +5453,366 @@
    "source_url": "https://event.bapdodi.cloud/event/18429"
   },
   {
+   "title": "eungcheon-20261220-1010-794 한국농수산식품유통공사 2026 농수산물 온라인도매시장 유튜브 만족도 조사",
+   "deadline": "2026-12-23",
+   "prize": "배달의민족 1만원권·300명",
+   "winners": 300,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%95%9C%EA%B5%AD%EB%86%8D%EC%88%98%EC%82%B0%EC%8B%9D%ED%92%88%EC%9C%A0%ED%8A%9C%EB%B8%8C-%EB%A7%8C%EC%A1%B1%EB%8F%84-%EC%A1%B0%EC%82%AC-64b115"
+  },
+  {
+   "title": "eungcheon-20261220-1010-795 농수산물 온라인도매시장 현장로그 거래중개인의 하루 시청 댓글",
+   "deadline": "2026-12-23",
+   "prize": "투썸 금액권 5천원권·200명",
+   "winners": 200,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC-%EC%98%A8%EB%9D%BC%EC%9D%B8%EB%8F%84%EB%A7%A4%EC%8B%9C%EC%9E%A5-%ED%98%84%EC%9E%A5%EB%A1%9C%EA%B7%B8-%EA%B1%B0%EB%9E%98%EC%A4%91%EA%B0%9C%EC%9D%B8%EC%9D%98-%ED%95%98%EB%A3%A8-%EC%8B%9C%EC%B2%AD-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-0f1dec"
+  },
+  {
+   "title": "eungcheon-20261220-1010-807 hy(한국야쿠르트) 팔로우 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "네이버페이 1만원·50명",
+   "winners": 50,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/hy-%ED%95%9C%EA%B5%AD%EC%95%BC%EC%BF%A0%EB%A5%B4%ED%8A%B8-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%9D%B4%EB%B2%A4%ED%8A%B8-50%EB%AA%85-12-23-036553"
+  },
+  {
+   "title": "eungcheon-20261220-1010-823 2026년 김포시 10대 뉴스 투표",
+   "deadline": "2026-12-23",
+   "prize": "파리바게뜨 롤케익·20명",
+   "winners": 20,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/2026%EB%85%84-%EA%B9%80%ED%8F%AC%EC%8B%9C-10%EB%8C%80-%EB%89%B4%EC%8A%A4-%ED%88%AC%ED%91%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-21b9ec"
+  },
+  {
+   "title": "eungcheon-20261220-1010-830 소브스 웰곰이의 첫 번째 주인 찾기 크리스마스",
+   "deadline": "2026-12-23",
+   "prize": "웰곰이 키링+리추얼핏·20명",
+   "winners": 20,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%86%8C%EB%B8%8C%EC%8A%A4-%EC%9B%B0%EA%B3%B0%EC%9D%B4%EC%9D%98-%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EC%A3%BC%EC%9D%B8-%EC%B0%BE%EA%B8%B0-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%9D%B4%EB%B2%A4%ED%8A%B8-c89365"
+  },
+  {
+   "title": "eungcheon-20261220-1010-831 용산공원TV 추워도 재밌잖아 어린이도 어른이도 잼컨",
+   "deadline": "2026-12-23",
+   "prize": "네이버페이 5천원권·20명",
+   "winners": 20,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%9A%A9%EC%82%B0%EA%B3%B5%EC%9B%90TV-%EC%B6%94%EC%9B%8C%EB%8F%84-%EC%9E%AC%EB%B0%8C%EC%9E%96%EC%95%84-%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%8F%84-%EC%96%B4%EB%A5%B8%EC%9D%B4%EB%8F%84-%EC%9E%BC%EC%BB%A8-a37185"
+  },
+  {
+   "title": "eungcheon-20261220-1010-834 통영관광개발공사 새로운 얼굴 캐릭터 투표",
+   "deadline": "2026-12-23",
+   "prize": "교촌·배민 5천원·메가커피·13명",
+   "winners": 13,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%86%B5%EC%98%81%EA%B4%80%EA%B4%91%EA%B0%9C%EB%B0%9C%EA%B3%B5%EC%82%AC-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%96%BC%EA%B5%B4-%EC%BA%90%EB%A6%AD%ED%84%B0-%ED%88%AC%ED%91%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-5284e7"
+  },
+  {
+   "title": "eungcheon-20261220-1010-836 미에로화이바 연말 파티 음료 지원 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "투썸 스초생·미에로화이바·스파클링·11명",
+   "winners": 11,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%AF%B8%EC%97%90%EB%A1%9C%ED%99%94%EC%9D%B4%EB%B0%94-%EC%97%B0%EB%A7%90-%ED%8C%8C%ED%8B%B0-%EC%9D%8C%EB%A3%8C-%EC%A7%80%EC%9B%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-12-23-156882"
+  },
+  {
+   "title": "eungcheon-20261220-1010-837 파세오 12월 팔로워 감사 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "네스프레소 머신·로션티슈·11명",
+   "winners": 11,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%8C%8C%EC%84%B8%EC%98%A4-12%EC%9B%94-%ED%8C%94%EB%A1%9C%EC%9B%8C-%EA%B0%90%EC%82%AC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-a68787"
+  },
+  {
+   "title": "eungcheon-20261220-1010-841 두끼떡볶이 두끼X요거트월드 연말 찰떡궁합 대작전",
+   "deadline": "2026-12-23",
+   "prize": "두끼 2인 식사권+요거트월드 1만원권·10명",
+   "winners": 10,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%91%90%EB%81%BC%EB%96%A1%EB%B3%B6%EC%9D%B4-%EB%91%90%EB%81%BCX%EC%9A%94%EA%B1%B0%ED%8A%B8%EC%9B%94%EB%93%9C-%EC%97%B0%EB%A7%90-%EC%B0%B0%EB%96%A1%EA%B6%81%ED%95%A9-%EB%8C%80%EC%9E%91%EC%A0%84-%EC%9D%B4%EB%B2%A4%ED%8A%B8-938a54"
+  },
+  {
+   "title": "eungcheon-20261220-1010-849 한화리조트 산타님 제 선물은 이걸로 주세요 댓글",
+   "deadline": "2026-12-23",
+   "prize": "네이버페이 5천원권·10명",
+   "winners": 10,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%95%9C%ED%99%94%EB%A6%AC%EC%A1%B0%ED%8A%B8-%EC%82%B0%ED%83%80%EB%8B%98-%EC%A0%9C-%EC%84%A0%EB%AC%BC%EC%9D%80-%EC%9D%B4%EA%B1%B8%EB%A1%9C-%EC%A3%BC%EC%84%B8%EC%9A%94-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-ee70ee"
+  },
+  {
+   "title": "eungcheon-20261220-1010-859 계룡시 케이크",
+   "deadline": "2026-12-23",
+   "prize": "배달의민족 상품권 1만원·5명",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EA%B3%84%EB%A3%A1%EC%8B%9C-%EC%BC%80%EC%9D%B4%ED%81%AC-9f8f15"
+  },
+  {
+   "title": "eungcheon-20261220-1010-862 그리팅 연말 홈파티 메뉴 댓글 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "등심 스테이크·5명",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EA%B7%B8%EB%A6%AC%ED%8C%85-%EC%97%B0%EB%A7%90-%ED%99%88%ED%8C%8C%ED%8B%B0-%EB%A9%94%EB%89%B4-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-12-23-d542e2"
+  },
+  {
+   "title": "eungcheon-20261220-1010-865 바른치킨 연말 행운 소문내기 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "제품 교환권·5명",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%B0%94%EB%A5%B8%EC%B9%98%ED%82%A8-%EC%97%B0%EB%A7%90-%ED%96%89%EC%9A%B4-%EC%86%8C%EB%AC%B8%EB%82%B4%EA%B8%B0-%EC%9D%B4%EB%B2%A4%ED%8A%B8-12-23-3880cb"
+  },
+  {
+   "title": "eungcheon-20261220-1010-867 한화손해보험 연말 감사 댓글",
+   "deadline": "2026-12-23",
+   "prize": "배달의민족 상품권 3만원권·5명",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%95%9C%ED%99%94%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98-%EC%97%B0%EB%A7%90-%EA%B0%90%EC%82%AC-%EB%8C%93%EA%B8%80-040773"
+  },
+  {
+   "title": "eungcheon-20261220-1010-873 교촌치킨 연말파티 어드벤트 캘린더 댓글",
+   "deadline": "2026-12-23",
+   "prize": "교촌치킨 3만원 상품권·3명",
+   "winners": 3,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EA%B5%90%EC%B4%8C%EC%B9%98%ED%82%A8-%EC%97%B0%EB%A7%90%ED%8C%8C%ED%8B%B0-%EC%96%B4%EB%93%9C%EB%B2%A4%ED%8A%B8-%EC%BA%98%EB%A6%B0%EB%8D%94-%EB%8C%93%EA%B8%80-%EC%9D%B4%EB%B2%A4%ED%8A%B8-12-23-8b91fd"
+  },
+  {
+   "title": "eungcheon-20261220-1010-876 율이만족 댓글이벤트 올해 잘쓴템",
+   "deadline": "2026-12-23",
+   "prize": "클렌징세트와 겔마스크팩·3명",
+   "winners": 3,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%9C%A8%EC%9D%B4%EB%A7%8C%EC%A1%B1-%EA%B7%B9%EC%8B%A4%EC%9A%A9%EC%A3%BC%EC%9D%98-%EC%9D%B8%EA%B0%84%EC%9D%B4-%EB%A7%A4%EC%9D%BC-%EC%93%B0%EB%8A%94-%EC%98%AC%ED%95%B4-%EC%9E%98%EC%93%B4%ED%85%9C-%EB%AD%98-%EC%A2%8B%EC%95%84%ED%95%A0%EC%A7%80-%EB%AA%B0%EB%9D%BC%EC%84%9C-%EB%8B%A4-f2bcc2"
+  },
+  {
+   "title": "eungcheon-20261220-1010-890 NH멤버스 NH포인트 2만원",
+   "deadline": "2026-12-23",
+   "prize": "NH포인트 2만원",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/NH%EB%A9%A4%EB%B2%84%EC%8A%A4-NH%ED%8F%AC%EC%9D%B8%ED%8A%B8-2%EB%A7%8C%EC%9B%90-887f83"
+  },
+  {
+   "title": "eungcheon-20261220-1010-894 경기도미래세대재단 경품 이벤트 투썸 쿠폰",
+   "deadline": "2026-12-23",
+   "prize": "투썸 쿠폰",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EA%B2%BD%EA%B8%B0%EB%8F%84%EB%AF%B8%EB%9E%98%EC%84%B8%EB%8C%80%EC%9E%AC%EB%8B%A8-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-eff563"
+  },
+  {
+   "title": "eungcheon-20261220-1010-896 국립스포츠박물관 경품 이벤트 커피",
+   "deadline": "2026-12-23",
+   "prize": "커피",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EA%B5%AD%EB%A6%BD%EC%8A%A4%ED%8F%AC%EC%B8%A0%EB%B0%95%EB%AC%BC%EA%B4%80-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-6408b6"
+  },
+  {
+   "title": "eungcheon-20261220-1010-898 남양주시 경품 이벤트 투썸 상품권",
+   "deadline": "2026-12-23",
+   "prize": "투썸 상품권",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-d380e9"
+  },
+  {
+   "title": "eungcheon-20261220-1010-901 더호텔속초 경품 이벤트 도미노피자",
+   "deadline": "2026-12-23",
+   "prize": "도미노피자",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EB%8D%94%ED%98%B8%ED%85%94%EC%86%8D%EC%B4%88-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-024632"
+  },
+  {
+   "title": "eungcheon-20261220-1010-918 수원특례시의회 경품 이벤트 BBQ 치킨",
+   "deadline": "2026-12-23",
+   "prize": "BBQ 치킨",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%88%98%EC%9B%90%ED%8A%B9%EB%A1%80%EC%8B%9C%EC%9D%98%ED%9A%8C-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-e3a847"
+  },
+  {
+   "title": "eungcheon-20261220-1010-929 윈세프 경품 이벤트 커피",
+   "deadline": "2026-12-23",
+   "prize": "커피",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%9C%88%EC%84%B8%ED%94%84-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-d33872"
+  },
+  {
+   "title": "eungcheon-20261220-1010-930 유니스터디 맘스터치 싸이플렉스버거",
+   "deadline": "2026-12-23",
+   "prize": "상세 참고",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%9C%A0%EB%8B%88%EC%8A%A4%ED%84%B0%EB%94%94-%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98-%EC%8B%B8%EC%9D%B4%ED%94%8C%EB%A0%89%EC%8A%A4%EB%B2%84%EA%B1%B0-a0331a"
+  },
+  {
+   "title": "eungcheon-20261220-1010-935 추성웅 어벤져스 둠스데이 로드둠 핫토이 리뷰 + 굿즈 무료나눔",
+   "deadline": "2026-12-23",
+   "prize": "상세 참고",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%EC%B6%94%EC%84%B1%EC%9B%85-%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4-%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4-%EB%A1%9C%EB%93%9C%EB%91%A0-%ED%95%AB%ED%86%A0%EC%9D%B4-%EB%A6%AC%EB%B7%B0-%EA%B5%BF%EC%A6%88-%EB%AC%B4%EB%A3%8C%EB%82%98%EB%88%94-%EB%94%94%EC%A6%88%EB%8B%88-%EC%8A%A4%ED%83%80%EB%9D%BC-0e6df4"
+  },
+  {
+   "title": "eungcheon-20261220-1010-940 하이원리조트 롯데리아 상품권",
+   "deadline": "2026-12-23",
+   "prize": "롯데리아 금액권 1만원",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%95%98%EC%9D%B4%EC%9B%90%EB%A6%AC%EC%A1%B0%ED%8A%B8-%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84-%EC%83%81%ED%92%88%EA%B6%8C-ba1aaa"
+  },
+  {
+   "title": "eungcheon-20261220-1010-945 한화솔루션 경품 이벤트 커피 상품권",
+   "deadline": "2026-12-23",
+   "prize": "커피 상품권",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-e40e7d"
+  },
+  {
+   "title": "eungcheon-20261220-1010-946 함소아 경품 이벤트 올리브영 상품권",
+   "deadline": "2026-12-23",
+   "prize": "올리브영 상품권",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%95%A8%EC%86%8C%EC%95%84-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-4c055b"
+  },
+  {
+   "title": "eungcheon-20261220-1010-947 화성시 경품 이벤트 커피",
+   "deadline": "2026-12-23",
+   "prize": "커피",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://eungcheon.com/event/%ED%99%94%EC%84%B1%EC%8B%9C-%EA%B2%BD%ED%92%88-%EC%9D%B4%EB%B2%A4%ED%8A%B8-a6126d"
+  },
+  {
    "title": "freeticket-경기도미래세대재단만족도 [경기도미래세대재단] 만족도 조사 편의점 모바일 상품권 5,000원권",
    "deadline": "2026-12-23",
    "prize": "편의점 모바일 상품권 5,000원권",
@@ -5921,6 +5849,18 @@
    "source_url": "https://freeticket.co.kr"
   },
   {
+   "title": "hanpun-LG유플러스모두의AI LG유플러스 모두의 AI 기대평 댓글 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "LG 스탠바이미 (1명), 교촌치킨 반반콤보+콜라 1.25L (5명), 메가커피 아이스 아메리카노 (20명)",
+   "winners": 20,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/efd8800872.html"
+  },
+  {
    "title": "hanpun-고용노동부일학습병행OX [고용노동부] 일학습병행 OX 퀴즈",
    "deadline": "2026-12-23",
    "prize": "할리스 콜드브루 라떼 R + 에그마요 5명",
@@ -5945,6 +5885,18 @@
    "source_url": "https://hanpun.xyz/e/5d43144d47.html"
   },
   {
+   "title": "hanpun-부천핸썹미로찾기 미로를 탈출해 글자를 완성해 주세요! 핸썹이의 미로 찾기",
+   "deadline": "2026-12-23",
+   "prize": "맥도날드 더블 쿼터파운더 치즈 세트 30명",
+   "winners": 30,
+   "announcement": "2026-12-30",
+   "announcement_date": "2026-12-30",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/1e0da75867.html"
+  },
+  {
    "title": "hanpun-빙그레씨라이프 [빙그레] 붕어싸만코 바다대탐험 씨라이프 이용권 댓글",
    "deadline": "2026-12-23",
    "prize": "씨라이프 무료이용권 코엑스 2인권 10개, 부산 10개 (20명)",
@@ -5967,18 +5919,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://hanpun.xyz/e/36e9c91390.html"
-  },
-  {
-   "title": "hanpun-자담치킨산타 [자담치킨] 산타 할아버지는 있다 vs 없다 댓글",
-   "deadline": "2026-12-23",
-   "prize": "자담치킨 모바일 상품권 2만 원",
-   "winners": null,
-   "announcement": "2026-12-24",
-   "announcement_date": "2026-12-24",
-   "instagram_url": null,
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://hanpun.xyz/e/3155f6c7cb.html"
   },
   {
    "title": "hanpun-제주시제라진연말결산 [제주시] 2026 제라진&햄실텐데 연말결산 유튜브 댓글",
@@ -6017,6 +5957,54 @@
    "source_url": "https://hanpun.xyz/e/0f7c4f0aeb.html"
   },
   {
+   "title": "moapick-생산기술연구원깡깡이 [한국생산기술연구원] 부산 깡깡이마을을 지나 첨단기술을 마주한 곳",
+   "deadline": "2026-12-23",
+   "prize": "네이버페이 2만원권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-24",
+   "announcement_date": "2026-12-24",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1109/"
+  },
+  {
+   "title": "moapick-온라인도매시장 [한국농수산식품유통공사] 온라인도매시장 12월 이벤트",
+   "deadline": "2026-12-23",
+   "prize": "투썸플레이스 모바일 금액 5,000원권 (200명)",
+   "winners": 200,
+   "announcement": "2026-12-30",
+   "announcement_date": "2026-12-30",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1088/"
+  },
+  {
+   "title": "쌀먹 [AND-TCG] 이토준지 콜렉트카드 박스 나눔 이벤트 (~12/23)",
+   "deadline": "2026-12-23",
+   "prize": "이토준지 콜렉트카드 1박스",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=3R-VLg4dpqI",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=3R-VLg4dpqI"
+  },
+  {
+   "title": "쌀먹 [KITECH] 이벤트 부산 깡깡이마을을 지나 첨단기술을 마주한 곳 (~12/23)",
+   "deadline": "2026-12-23",
+   "prize": "네이버페이 2만원권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-24",
+   "announcement_date": "2026-12-24",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=GXLFTk3Iiw8",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=GXLFTk3Iiw8"
+  },
+  {
    "title": "쌀먹 [KOREAZ] (Event) K-Pop Goes Global! Enjoying it with Sungwoon & Woojin | KOREAZ",
    "deadline": "2026-12-23",
    "prize": "블루투스 스피커 5명",
@@ -6053,6 +6041,18 @@
    "source_url": "https://www.instagram.com/p/DggeXG3mHI8/"
   },
   {
+   "title": "쌀먹 [경상북도사회적경제지원센터] 연말맞이 초성퀴즈 이벤트 - 스타벅스 3만원권 20명 (~12/23)",
+   "deadline": "2026-12-23",
+   "prize": "스타벅스 모바일 카드 30,000원권 (총 20명)",
+   "winners": 20,
+   "announcement": "2026-12-24 이내",
+   "announcement_date": "2026-12-24",
+   "instagram_url": "https://www.instagram.com/p/DhFAXlUmc1V/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFAXlUmc1V/"
+  },
+  {
    "title": "쌀먹 [교보증권 머니텐 Money10] IT 잘 보영 다음 편 주제 댓글 이벤트 (~12/23)",
    "deadline": "2026-12-23",
    "prize": "교보문고 기프트카드 3명",
@@ -6077,18 +6077,6 @@
    "source_url": "https://www.instagram.com/p/Dg_tvH3Pkn-/"
   },
   {
-   "title": "쌀먹 [네이버페이] 세계 최초 아이템을 찾아라 정답 댓글 이벤트 (~12/23)",
-   "deadline": "2026-12-23",
-   "prize": "네이버페이 포인트 1만원 20명",
-   "winners": 20,
-   "announcement": "2026-12-31 개별 DM",
-   "announcement_date": "2026-12-31",
-   "instagram_url": "https://www.instagram.com/p/DhFRltTvIyC/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhFRltTvIyC/"
-  },
-  {
    "title": "쌀먹 [대헌수산] 대게 무료 나눔 4일차 이벤트 (~12/23)",
    "deadline": "2026-12-23",
    "prize": "러시아 대게다리 500g 10명",
@@ -6111,6 +6099,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=aAvArQurAXk",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=aAvArQurAXk"
+  },
+  {
+   "title": "쌀먹 [마블컬렉션] 용산점 리뉴얼 기념 팔로우 이벤트 - CGV 둠스데이 전용권 20명 (~12/23)",
+   "deadline": "2026-12-23",
+   "prize": "CGV 둠스데이 전용권 (추첨 20명, 1인 1매)",
+   "winners": 20,
+   "announcement": "2026-12-24",
+   "announcement_date": "2026-12-24",
+   "instagram_url": "https://www.instagram.com/p/DhFO-sJgXQq/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFO-sJgXQq/"
   },
   {
    "title": "쌀먹 [면사랑] 일상모먼트 연말 파스타 댓글 이벤트 (~12/23)",
@@ -6185,18 +6185,6 @@
    "source_url": "https://www.instagram.com/p/DhEvLEbJbJe/"
   },
   {
-   "title": "쌀먹 [오늘도 쌀먹] 댓글 한 줄에 메가커피 100명? 하나투어 밍글링 투어 댓글 이벤트 참여법 (~12/23)",
-   "deadline": "2026-12-23",
-   "prize": "메가MGC커피 아메리카노 100명",
-   "winners": 100,
-   "announcement": "2026-12-28 댓글 발표 후 개별 DM",
-   "announcement_date": "2026-12-28",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=7xRn4uLaiHI",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=7xRn4uLaiHI"
-  },
-  {
    "title": "쌀먹 [오잡유] (이벤트) 오목장 14화 | 천냥 백화점 오픈! (웜 · 양말 · 지비츠) (~12/23)",
    "deadline": "2026-12-23",
    "prize": "오슬로 양말 2종+수건 1종 10명 (착불)",
@@ -6269,6 +6257,18 @@
    "source_url": "https://www.youtube.com/watch?v=UZJbF8vN4lQ"
   },
   {
+   "title": "쌀먹 [치모기 Chimogi] 신년 운세 봐드립니다. 2026 치모기 구독자 이벤트 (~12/23)",
+   "deadline": "2026-12-23",
+   "prize": "애니메이션 굿즈 꾸러미 7종 중 택1 (스파오 아카츠키 망토, 사쿠라",
+   "winners": null,
+   "announcement": "2026-12-25",
+   "announcement_date": "2026-12-25",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=WQmlDOa2__E",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=WQmlDOa2__E"
+  },
+  {
    "title": "쌀먹 [카모스중고차] 구독자 이벤트 / 400만원대로 이 정도 컨디션이 가능하다고? 현대 'i30 중고차' (~12/23)",
    "deadline": "2026-12-23",
    "prize": "투썸플레이스 케이크 기프티콘 (인원 미표기)",
@@ -6315,6 +6315,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/Dg9wghklOcC/"
+  },
+  {
+   "title": "유벤트 [Gomja 곰자TV] 천종삼 먹어봤습니다 뷰오케이 LOTUS-P 증정 (~12/23)",
+   "deadline": "2026-12-23",
+   "prize": "뷰오케이 LOTUS-P 헬멧 발수 코팅제 (3명)",
+   "winners": 3,
+   "announcement": "2026-12-24",
+   "announcement_date": "2026-12-24",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=ibJYcp951tM",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=ibJYcp951tM"
   },
   {
    "title": "프리티켓 #271 [쎈텐] 부이 폴딩 카메라 등 경품",
@@ -6425,18 +6437,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/677114"
   },
   {
-   "title": "[인천광역시의회] 시민께 드리는 4가지 약속 댓글 이벤트",
-   "deadline": "2026-12-24",
-   "prize": "CGV 기프트카드 3만원 모바일쿠폰 (3명), 메가커피 아이스 아메리카노 기프티콘 (30명) | 마감 2026-12-24 | 발표 2026-12-28 (인천광역시의회 유튜브 커뮤니티 게시물)",
-   "winners": 30,
-   "announcement": "2026-12-28",
-   "announcement_date": "2026-12-28",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=bS120OdKGyY",
-   "google_form_url": "https://forms.gle/npJCg4giVFVCooDZA",
-   "source_url": "https://www.suto.co.kr/cpevent/676683"
-  },
-  {
    "title": "[중소벤처기업부, 한국청년기업가정신재단] 당신의 재도전 이야기를 들려주세요",
    "deadline": "2026-12-24",
    "prize": "투썸플레이스 아메리카노 (20명)",
@@ -6445,7 +6445,7 @@
    "announcement_date": "2026-12-30",
    "instagram_url": null,
    "youtube_url": "https://www.youtube.com/post/Ugkx6WdnY4iTUOqwkwpr0pmtFQfsnNZHcjVl",
-   "google_form_url": null,
+   "google_form_url": "https://forms.gle/h9AKbCi1mTTUYcps8",
    "source_url": "https://www.suto.co.kr/cpevent/675766"
   },
   {
@@ -6497,6 +6497,18 @@
    "source_url": "https://event.bapdodi.cloud/event/18589"
   },
   {
+   "title": "bapdodi-20261219-insta-790 🎄 VEIMIA CHRISTMAS GIVEAWAY 🎁",
+   "deadline": "2026-12-24",
+   "prize": "보온 홈웨어 세트 + 보온 양말",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19535"
+  },
+  {
    "title": "bapdodi-롯데웰푸드연말여행 [롯데웰푸드] 설렘 가득한 연말 여행 이벤트",
    "deadline": "2026-12-24",
    "prize": "내셔널지오그래픽 캐리어 26형 4명",
@@ -6509,16 +6521,16 @@
    "source_url": "https://event.bapdodi.cloud/event/18563"
   },
   {
-   "title": "ddalkak-tongyeong-hansan-festival-timing-survey-2612 [통영문화재단] 제66회 통영한산대첩축제 개최시기 관련 시민 여론조사",
+   "title": "freeticket-KTG케인싸던킨 [KT&G] 던킨 도너츠 6개입",
    "deadline": "2026-12-24",
-   "prize": "모바일 커피쿠폰 (30명)",
-   "winners": 30,
+   "prize": "던킨 도너츠 6개입",
+   "winners": null,
    "announcement": null,
    "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
-   "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform",
-   "source_url": "https://ddalkak.work/events/tongyeong-hansan-festival-timing-survey-2612"
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
   },
   {
    "title": "freeticket-동홍동 [동홍동] 탐나는전 5,000원",
@@ -6533,12 +6545,36 @@
    "source_url": "https://freeticket.co.kr"
   },
   {
+   "title": "freeticket-씨월드BBQ [씨월드] BBQ 황금올리브 치킨 기프티콘",
+   "deadline": "2026-12-24",
+   "prize": "BBQ 황금올리브 치킨 기프티콘",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
    "title": "freeticket-용인특례시의회 [용인특례시의회] 공차 블랙밀크티·치킨 브리또",
    "deadline": "2026-12-24",
    "prize": "공차 블랙밀크티·치킨 브리또",
    "winners": null,
    "announcement": "2026-12-31 추첨 발표",
    "announcement_date": "2026-12-31",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
+   "title": "freeticket-저축은행중앙회네이버페이 [저축은행중앙회] 네이버페이 포인트 쿠폰",
+   "deadline": "2026-12-24",
+   "prize": "네이버페이 포인트 쿠폰",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
@@ -6579,6 +6615,30 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://hanpun.xyz/e/603c87ae10.html"
+  },
+  {
+   "title": "hanpun-넥센타이어이상적토크3화 [넥센타이어] 이상적 토크 3화 댓글",
+   "deadline": "2026-12-24",
+   "prize": "배달의민족 모바일 상품권 1만 원권 (20명)",
+   "winners": 20,
+   "announcement": "2026-12-30 dup_check SUSPECT",
+   "announcement_date": "2026-12-30",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/179dd1252b.html"
+  },
+  {
+   "title": "hanpun-노란우산EP12 오늘의 노란우산 EP.12 댓글 퀴즈",
+   "deadline": "2026-12-24",
+   "prize": "네이버페이 5,000원 (5명)",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/2909fa0f81.html"
   },
   {
    "title": "hanpun-대구보건대학교초성퀴즈 대구보건대학교 글로컬대학 초성퀴즈 EVENT",
@@ -6713,6 +6773,30 @@
    "source_url": "https://hanpun.xyz/e/9a9883b35b.html"
   },
   {
+   "title": "moapick-LG유플러스심플 [LG유플러스] 고객의 이야기로 모두의 일상을 심플하게",
+   "deadline": "2026-12-24",
+   "prize": "아웃백 세트 (2명)",
+   "winners": 2,
+   "announcement": "2027-01-07",
+   "announcement_date": "2027-01-07",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1078/"
+  },
+  {
+   "title": "moapick-던킨피너츠 [던킨] 미리메리크리스마스 피너츠X던킨 신제품, 굿즈 리뷰",
+   "deadline": "2026-12-24",
+   "prize": "던킨 모바일 교환권 1만 원권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-30",
+   "announcement_date": "2026-12-30",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1100/"
+  },
+  {
    "title": "nonsan-council-sns-comment-2612 [논산시의회] 12월 SNS 이벤트 논산시의회에 한마디",
    "deadline": "2026-12-24",
    "prize": "올리브영 모바일쿠폰 5,000원권 60명",
@@ -6725,30 +6809,6 @@
    "source_url": "https://ddalkak.work/events/nonsan-council-sns-comment-2612"
   },
   {
-   "title": "yuvent-이마트붕어빵1 [이마트24] 붕어빵데렐라 EP.1 정답 댓글 (~12/24)",
-   "deadline": "2026-12-24",
-   "prize": "이마트24 모바일상품권 3천원권 (5명)",
-   "winners": 5,
-   "announcement": "2026-12-29 방식 미표기",
-   "announcement_date": "2026-12-29",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=Av1iezj0w7g",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=Av1iezj0w7g"
-  },
-  {
-   "title": "yuvent-이마트붕어빵2 [이마트24] 붕어빵데렐라 EP.2 정답 댓글 (~12/24)",
-   "deadline": "2026-12-24",
-   "prize": "이마트24 모바일상품권 3천원권 (5명)",
-   "winners": 5,
-   "announcement": "2026-12-29 방식 미표기",
-   "announcement_date": "2026-12-29",
-   "instagram_url": null,
-   "youtube_url": "https://www.youtube.com/watch?v=1qZL2T3oRIU",
-   "google_form_url": null,
-   "source_url": "https://www.youtube.com/watch?v=1qZL2T3oRIU"
-  },
-  {
    "title": "쌀먹 [LOVELY핫핑] [이벤트있음!!] 통통녀 연말룩 고민고민 하지마(세요)ㅣ원피스ㅣ투피스ㅣ셋업ㅣ빅사이즈ㅣ통통녀코디 (~12/24)",
    "deadline": "2026-12-24",
    "prize": "쿠팡이츠 1만 쿠폰 2",
@@ -6759,30 +6819,6 @@
    "youtube_url": "https://www.youtube.com/watch?v=i0zsLBZMagc",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=i0zsLBZMagc"
-  },
-  {
-   "title": "쌀먹 [PSAI] 크리스마스 팔로우 이벤트 - 스타벅스 5천원 기프티콘 10명 (~12/24)",
-   "deadline": "2026-12-24",
-   "prize": "스타벅스 5,000원 기프티콘 (10명)",
-   "winners": 10,
-   "announcement": "2026-12-25",
-   "announcement_date": "2026-12-25",
-   "instagram_url": "https://www.instagram.com/p/DgtmiPNR8wR/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DgtmiPNR8wR/"
-  },
-  {
-   "title": "쌀먹 [계양전기] 계양 EVO+ 출시 기념 댓글 이벤트 (~12/24)",
-   "deadline": "2026-12-24",
-   "prize": "총 125명 경품",
-   "winners": 125,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DhAJdljk-0x/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhAJdljk-0x/"
   },
   {
    "title": "쌀먹 [꽃윤희] 구독자 4만 돌파 감사 이벤트 (~12/24)",
@@ -6845,6 +6881,18 @@
    "source_url": "https://www.youtube.com/watch?v=0vq1oH4oZ7o"
   },
   {
+   "title": "쌀먹 [박세리의 속사정] 세리의 크리스마스 하우스 오븐없이 디저트 만들기, 트리꾸미기 (+구독자이벤트) (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "1등 더파인프리미엄 본품 (1명)",
+   "winners": 1,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=LFnMZSMSTFM",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=LFnMZSMSTFM"
+  },
+  {
    "title": "쌀먹 [버트골프 - 버디트레인] 골프 용품 구독자 이벤트 (~12/24)",
    "deadline": "2026-12-24",
    "prize": "골프 용품 5종",
@@ -6857,6 +6905,18 @@
    "source_url": "https://www.youtube.com/watch?v=AyWrdjCxYH8"
   },
   {
+   "title": "쌀먹 [비그룸] 겨울 남자 향수 원픽 댓글 이벤트 (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "[그라펜] 타투 퍼퓸 레더 50ml 본품 (59,000원 상당)",
+   "winners": null,
+   "announcement": "2026-12-21",
+   "announcement_date": "2026-12-21",
+   "instagram_url": "https://www.instagram.com/p/DhFYafnH7fL/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFYafnH7fL/"
+  },
+  {
    "title": "쌀먹 [뽑았또우] 12월 구독자 이벤트 치이카와 굿즈 2종 선물 (~12/24)",
    "deadline": "2026-12-24",
    "prize": "치이카와 굿즈 2종 (총 2명)",
@@ -6867,6 +6927,30 @@
    "youtube_url": "https://www.youtube.com/watch?v=VIhCHMu8vuU",
    "google_form_url": null,
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B26120229&detailCategory=CATE_community892"
+  },
+  {
+   "title": "쌀먹 [사이로/위헬프] 2026 사이로 어워즈 퀴즈 이벤트 (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "사이로 마음상 3명 편의점 상품권 3만원권",
+   "winners": 3,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": "https://www.instagram.com/p/DhFO8DwEzDA/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFO8DwEzDA/"
+  },
+  {
+   "title": "쌀먹 [삼보시] 구독자 1000명 기념! Q&A 이벤트 참여하고 쿠폰 받자~! || 마비노기 모바일 (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "마비노기 모바일 파트너 & 팔로워 쿠폰 1장 (100명)",
+   "winners": 100,
+   "announcement": "2026-12-25",
+   "announcement_date": "2026-12-25",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=aSK-XLsnWP8",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=aSK-XLsnWP8"
   },
   {
    "title": "쌀먹 [서울대학교병원 강남센터] [감상평이벤트] 당뇨 있다면 '잘 보인다'는 말이 가장 위험합니다 | 아이콘택트 | 최혁진 교수님 (~12/24)",
@@ -6927,6 +7011,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=dRTVQFE9Wv4",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=dRTVQFE9Wv4"
+  },
+  {
+   "title": "쌀먹 [요거트월드] 요월 생딸기 와플 댓글 이벤트 (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "요거트월드 1만원권 (3명)",
+   "winners": 3,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": "https://www.instagram.com/p/DhFapQ0yPIk/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFapQ0yPIk/"
   },
   {
    "title": "쌀먹 [유백] [OnceHuman] 크리스마스 구독자 감사 이벤트 (~12/24)",
@@ -7013,6 +7109,18 @@
    "source_url": "https://www.instagram.com/p/DhCxQ6-n0n-/"
   },
   {
+   "title": "쌀먹 [휴베이스] 초성퀴즈 댓글 이벤트 (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "커피 기프티콘 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": "https://www.instagram.com/p/DhFOkrYFsRZ/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFOkrYFsRZ/"
+  },
+  {
    "title": "쌀먹 서울에너지공사 창립 10주년 기념 이벤트 (~12/24)",
    "deadline": "2026-12-24",
    "prize": "애플워치 11(1명), 신세계상품권 5만원권(2명), 신세계상품권 3만원권(5명), 햄버거 3종 기프티콘(10명), 커피 기프티콘(30명)",
@@ -7023,18 +7131,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B26120794&detailCategory=CATE_community892"
-  },
-  {
-   "title": "쌀먹 영도구정신건강복지센터 '올해도, 안녕?' 온라인 송년회 이벤트 (~12/24)",
-   "deadline": "2026-12-24",
-   "prize": "2인 커피 쿠폰 100명",
-   "winners": 100,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DhCS2TxGGtW/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhCS2TxGGtW/"
   },
   {
    "title": "쌀먹 오아이비 미니도트 긴팔 실내복 런칭 이벤트 (~12/24)",
@@ -7071,6 +7167,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/Dg9X-rgEc80/"
+  },
+  {
+   "title": "유벤트 [gogori 고고리] 나혼자 명동코스 Vlog 구독자이벤트 (~12/24)",
+   "deadline": "2026-12-24",
+   "prize": "곰돌이 키링 (1명)",
+   "winners": 1,
+   "announcement": "2026-12-25",
+   "announcement_date": "2026-12-25",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=Mx8eJGhh_bQ",
+   "google_form_url": "https://forms.gle/iyf7D3cQR1CCFUWH7",
+   "source_url": "https://www.youtube.com/watch?v=Mx8eJGhh_bQ"
   },
   {
    "title": "이벤트하우스 10605 [신세계V] 신세계V 엘프 인증하고 상품권 3만원 받자",
@@ -7241,18 +7349,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/671655"
   },
   {
-   "title": "[서울시 용산공원 활성화 프로그램 운영단] 용산공원 시민참여프로그램 시민 의견 이벤트",
-   "deadline": "2026-12-25",
-   "prize": "BBQ 치킨 세트 5명, 도미노피자 세트 8명, 투썸플레이스 기프티콘 12명 총 25명",
-   "winners": 25,
-   "announcement": "2026-12-28 개별 연락",
-   "announcement_date": "2026-12-28",
-   "instagram_url": null,
-   "youtube_url": null,
-   "google_form_url": "https://forms.gle/yQ6p5z5eNj1SFxfx9",
-   "source_url": "https://www.suto.co.kr/cpevent/677534"
-  },
-  {
    "title": "[서울시 용산공원 활성화 프로그램 운영단] 용산기지 둘레길 산책 시민 의견 이벤트",
    "deadline": "2026-12-25",
    "prize": "BBQ 치킨 세트 5명, 도미노피자 세트 8명, 투썸플레이스 기프티콘 12명 총 25명",
@@ -7313,18 +7409,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/677804"
   },
   {
-   "title": "[전통시장육성재단] 청년몰 이름 맞히고 선물 GET+F",
-   "deadline": "2026-12-25",
-   "prize": "투썸플레이스 부드러운 고구마 생크림 케이크(쁘띠)+아메리카노 R (60명)",
-   "winners": 60,
-   "announcement": "2027-01-08",
-   "announcement_date": "2027-01-08",
-   "instagram_url": "https://www.instagram.com/p/Dgyf-gtvv54/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/676499"
-  },
-  {
    "title": "[한국산업은행] 산타 꾹꾹곰 소원 댓글 이벤트",
    "deadline": "2026-12-25",
    "prize": "투썸플레이스 떠먹는 아박 20명",
@@ -7335,18 +7419,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/Dg6RP46tpVl"
-  },
-  {
-   "title": "[한국지역난방공사] 따소미 2026 결산 퀴즈+F",
-   "deadline": "2026-12-25",
-   "prize": "신세계상품권 10만원 1명·투썸플레이스 스초생 프레지에 24명",
-   "winners": 24,
-   "announcement": "2026-12-29",
-   "announcement_date": "2026-12-29",
-   "instagram_url": "https://www.instagram.com/p/Dg850LEj1e9/",
-   "youtube_url": null,
-   "google_form_url": "https://forms.gle/teoJSPTS1DtBEUXD9",
-   "source_url": "https://www.suto.co.kr/cpevent/677481"
   },
   {
    "title": "[한국해양진흥공사] 한국해양진흥공사 11월 소식",
@@ -7433,6 +7505,18 @@
    "source_url": "https://event.bapdodi.cloud/event/18903"
   },
   {
+   "title": "bapdodi-20261219-new-106 국민연금 초성 퀴즈 이벤트 커피 기프티콘 15명 #shorts #이벤트",
+   "deadline": "2026-12-25",
+   "prize": "커피 기프티콘",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19354"
+  },
+  {
    "title": "freeticket-DAURORE [DAURORE] DAURORE 본품",
    "deadline": "2026-12-25",
    "prize": "DAURORE 본품",
@@ -7467,6 +7551,30 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://hanpun.xyz/e/6e9d91d12e.html"
+  },
+  {
+   "title": "hanpun-iM타운돈beafraidEP1 iM타운 #돈beafraid EP.1 댓글 이벤트",
+   "deadline": "2026-12-25",
+   "prize": "메가MGC커피 아메리카노(H) (15명)",
+   "winners": 15,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/17ce0dec85.html"
+  },
+  {
+   "title": "hanpun-신한금융그룹존박녹음실 신한금융그룹 존박 녹음실 방명록 댓글 이벤트",
+   "deadline": "2026-12-25",
+   "prize": "투썸플레이스 카페라떼 R 2잔 (5명)",
+   "winners": 5,
+   "announcement": "2027-01-08 dup_check SUSPECT",
+   "announcement_date": "2027-01-08",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/91cfe02638.html"
   },
   {
    "title": "hanpun-월드비전김혜자 [월드비전] 김혜자의 안부 제작 비하인드 댓글",
@@ -7517,6 +7625,18 @@
    "source_url": "https://hanpun.xyz/e/ecc7a84957.html"
   },
   {
+   "title": "moapick-건설기술연구원퀴즈 [한국건설기술연구원] NEXT Level 시즌2 5편 퀴즈 이벤트",
+   "deadline": "2026-12-25",
+   "prize": "편의점 상품권 1만원권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1087/"
+  },
+  {
    "title": "쌀먹 [GH 경기주택도시공사] 산타에게 보내는 우리집 위시리스트 (~12/25)",
    "deadline": "2026-12-25",
    "prize": "호식이두마리치킨 기프티콘 (20명)",
@@ -7563,6 +7683,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DhEvFYsRzVg/"
+  },
+  {
+   "title": "쌀먹 [냥코연구가] 2026 트릭시·쌍루노 계정 공짜로 드립니다 냥코 13.5주년 총정리 (크리스마스 나눔) (~12/25)",
+   "deadline": "2026-12-25",
+   "prize": "냥코대전쟁 리세마라 계정 1개 (울트라 슈퍼 레어 7종, 고양이 통조림 1620개, 유저 랭크 2666)",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=4teSgBweCf8",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=4teSgBweCf8"
   },
   {
    "title": "쌀먹 [롯데백화점 노원점] 노원롯백 크리스마스 포토 & 위시트리 이벤트 (~12/25)",
@@ -7613,6 +7745,18 @@
    "source_url": "https://www.instagram.com/p/DhE199LGIRk/"
   },
   {
+   "title": "쌀먹 [올바른솥뚜껑삼겹살] 크리스마스 퀴즈 이벤트 - 카페라떼 기프티콘 30명 (~12/25)",
+   "deadline": "2026-12-25",
+   "prize": "따뜻한 카페라떼 기프티콘 (30명)",
+   "winners": 30,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": "https://www.instagram.com/p/DhFRjRchTq2/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFRjRchTq2/"
+  },
+  {
    "title": "쌀먹 [유한대학교] YUHAN CHRISTMAS - Make It! Light It! (~12/25)",
    "deadline": "2026-12-25",
    "prize": "스타벅스 1만원 기프티콘(20명)",
@@ -7637,6 +7781,18 @@
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B261202140&detailCategory=CATE_community892"
   },
   {
+   "title": "쌀먹 [인초] 쿠지스테이션 온라인 쿠지 먼작귀 실내화 구독자 댓글 이벤트 (~12/25)",
+   "deadline": "2026-12-25",
+   "prize": "먼작귀 실내화 (1명)",
+   "winners": 1,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=QV1XoMz_5wM",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=QV1XoMz_5wM"
+  },
+  {
    "title": "쌀먹 [지니뿡 JINIBBUNG] 윤지 B98 Pro 구독자 이벤트 (~12/25)",
    "deadline": "2026-12-25",
    "prize": "YUNZII B98 PRO 라일락 퍼플 1대",
@@ -7659,18 +7815,6 @@
    "youtube_url": "https://www.youtube.com/watch?v=B7g1zzhT4HI",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=B7g1zzhT4HI"
-  },
-  {
-   "title": "쌀먹 [한국수자원조사기술원] 수꼼이의 행운 자판기 댓글 이벤트 (~12/25)",
-   "deadline": "2026-12-25",
-   "prize": "신세계상품권 1만원권 15명",
-   "winners": 15,
-   "announcement": "2026-12-31",
-   "announcement_date": "2026-12-31",
-   "instagram_url": "https://www.instagram.com/p/DhCl8tXmNq_/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhCl8tXmNq_/"
   },
   {
    "title": "쌀먹 베이비시오나 크리스마스 산타 퀴즈 댓글 이벤트 (~12/25)",
@@ -7769,6 +7913,42 @@
    "source_url": "https://ddalkak.work/events/tp-homepage-survey-2612"
   },
   {
+   "title": "hanpun-엑셀비프20k팔로워 엑셀비프 20k 팔로워 달성 기념 이벤트",
+   "deadline": "2026-12-26",
+   "prize": "플랫아이언 2팩 (3명), 엑셀비프 바베큐 육포 2개 (3명)",
+   "winners": 3,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/bf68d4bbf6.html"
+  },
+  {
+   "title": "hanpun-온뉴바닐라코모닝프렙 온뉴×바닐라코 2-STEP 모닝 프렙 루틴 댓글 이벤트",
+   "deadline": "2026-12-26",
+   "prize": "바닐라코 스킨 베리어 로션 100ml (3명)",
+   "winners": 3,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/2433cfb37e.html"
+  },
+  {
+   "title": "쌀먹 [e스포츠잡] 팔로우 이벤트 OPEN (~12/26)",
+   "deadline": "2026-12-26",
+   "prize": "1등 구단 유니폼 1벌",
+   "winners": null,
+   "announcement": "2026-12-27 또는 추후 안내",
+   "announcement_date": "2026-12-27",
+   "instagram_url": "https://www.instagram.com/p/DhHR_OoTsPi/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhHR_OoTsPi/"
+  },
+  {
    "title": "쌀먹 [reviewnik 리뷰닉] SAUNGYU BK4020D 북쉘프 스피커 구독자 이벤트 (~12/26)",
    "deadline": "2026-12-26",
    "prize": "SAUNGYU 북쉘프 스피커 BK4020D 4세대 2대",
@@ -7779,6 +7959,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=6kH5Q2guKeM",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=6kH5Q2guKeM"
+  },
+  {
+   "title": "쌀먹 [뷰라tv] 땅콩형 얼굴·무너진 턱선 주목! 피부과 오마카세급 홈케어 트리폴라 스탑 브이엑스2 댓글 이벤트 (~12/26)",
+   "deadline": "2026-12-26",
+   "prize": "아이소이 선물 (2명)",
+   "winners": 2,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=2wy76318TMA",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=2wy76318TMA"
   },
   {
    "title": "쌀먹 [삼둥이네 키린이] 프리플로우 archon ak68 핑크블라썸 구독자이벤트 62탄 (~12/26)",
@@ -7827,6 +8019,30 @@
    "youtube_url": "https://www.youtube.com/watch?v=zJJN0fUpP-k",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=zJJN0fUpP-k"
+  },
+  {
+   "title": "쌀먹 [집요정 지지] 지지네 식꾸들 3천명 감사 이벤트 (~12/26)",
+   "deadline": "2026-12-26",
+   "prize": "실바니안 우편함이 있는 초콜릿 토끼 이층집 (인형·하우스·주방·식탁·침실 구성 일체)",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": "https://www.instagram.com/p/DhH9yEKkYvI/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhH9yEKkYvI/"
+  },
+  {
+   "title": "유벤트 [TekkenFactory] [구독자 이벤트] 리리 기술 맞아요? 철권태그2 기술스왑 콤보 (~12/26)",
+   "deadline": "2026-12-26",
+   "prize": "배달의민족 모바일 상품권 2만원권 (3명)",
+   "winners": 3,
+   "announcement": "2026-12-27",
+   "announcement_date": "2026-12-27",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=__IvJbdA2AM",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=__IvJbdA2AM"
   },
   {
    "title": "EH 11691 [국립해양생물자원관] 해양생물자원관 만족도 조사하고 파리바게뜨 받자",
@@ -7947,18 +8163,6 @@
    "youtube_url": null,
    "google_form_url": "https://forms.gle/TJJNwDdcXLnfwtZR7",
    "source_url": "https://www.suto.co.kr/cpevent/677171"
-  },
-  {
-   "title": "[대한민국정부] 20만 구독자 감사",
-   "deadline": "2026-12-27",
-   "prize": "디지털 온누리상품권 5천 원 200명",
-   "winners": 200,
-   "announcement": "2026-12-31 인스타그램 스토리·네이버 블로그",
-   "announcement_date": "2026-12-31",
-   "instagram_url": "https://www.instagram.com/p/Dg9o7qDh1f-/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677615"
   },
   {
    "title": "[더현대 대구] MOVIE PICK 당신의 연말 영화는?",
@@ -8261,18 +8465,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/677406"
   },
   {
-   "title": "[피에프창] 피에프창 연말 댓글 이벤트",
-   "deadline": "2026-12-27",
-   "prize": "시그니처 롯데월드몰점 2인 특별 식사 초대권 1명·5만원 식사권 1명·3만원 식사권 3명·네이버페이 1,000원권 20명",
-   "winners": 20,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/Dg9fzICGIR8/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677592"
-  },
-  {
    "title": "[하이오주식회사] 하이오주식회사 12월 경품 이벤트",
    "deadline": "2026-12-27",
    "prize": "배스킨라빈스 아이스크림 싱글레귤러 모바일 쿠폰 (20명)",
@@ -8355,6 +8547,54 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://event.bapdodi.cloud/event/18948"
+  },
+  {
+   "title": "bapdodi-20261219-1710-youtube-257 토르랑 스티브 만나고 왔습니다! [어벤져스: 둠스데이] 개봉 전 예측쇼 | 라플위클리 S6 ep.39 - 어벤져스 #궤도 #안현모 #이동진 [PLUS]",
+   "deadline": "2026-12-27",
+   "prize": "[어벤져스: 둠스데이] 한정판 오리지널 굿즈",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19775"
+  },
+  {
+   "title": "bapdodi-20261219-insta-936 크리스마스 세탁실 속 틀린 그림을 찾아주세요! 🎄",
+   "deadline": "2026-12-27",
+   "prize": "미확인",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19229"
+  },
+  {
+   "title": "bapdodi-20261219-insta-940 EVENT #이벤트",
+   "deadline": "2026-12-27",
+   "prize": "공식 페이지에서 확인",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19360"
+  },
+  {
+   "title": "bapdodi-20261219-insta-941 🏆 2026 교육부 콘텐츠 시상식",
+   "deadline": "2026-12-27",
+   "prize": "배달의민족 1만 원권",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19393"
   },
   {
    "title": "bapdodi-2050탄소중립다짐 [2050 탄소중립녹색성장위원회] 새해 다짐 댓글 이벤트",
@@ -8441,6 +8681,18 @@
    "source_url": "https://hanpun.xyz/e/e53996957a.html"
   },
   {
+   "title": "hanpun-상미당빵굿어택4화 빵굿어택 4화 댓글 이벤트",
+   "deadline": "2026-12-27",
+   "prize": "파리바게뜨 교환권 1만 원 (10명), 배스킨라빈스 교환권 1만 원 (10명)",
+   "winners": 10,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/69769a2a3e.html"
+  },
+  {
    "title": "hanpun-하나금융신년 [하나금융그룹] 2027 신년맞이 댓글",
    "deadline": "2026-12-27",
    "prize": "하정우 작가 달력 & A5노트 & 엽서 2종 (5명)",
@@ -8463,6 +8715,30 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://hanpun.xyz/e/f98468cb14.html"
+  },
+  {
+   "title": "moapick-IBK거울 [IBK기업은행] ATM에 달린 거울, 왜 있는 걸까?! IBK탐구생활 15탄",
+   "deadline": "2026-12-27",
+   "prize": "메가커피 골드망고스무디 (5명)",
+   "winners": 5,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1077/"
+  },
+  {
+   "title": "쌀먹 CJ웰케어 2026 연말 감사 이벤트 (~12/27)",
+   "deadline": "2026-12-27",
+   "prize": "맥플랜 쉐이크 1box(5개입) 맛 랜덤 증정 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": "https://www.instagram.com/p/DhFTQVbOKyA/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFTQVbOKyA/"
   },
   {
    "title": "쌀먹 [KT] 모두의 AI '이음큐브' 질문 댓글 이벤트 (~12/27)",
@@ -8511,18 +8787,6 @@
    "youtube_url": "https://www.youtube.com/watch?v=ofCprGjeKNA",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=ofCprGjeKNA"
-  },
-  {
-   "title": "쌀먹 [기후대응위] 그득이 스티커 새해 탄소중립 다짐 이벤트 (~12/27)",
-   "deadline": "2026-12-27",
-   "prize": "그득이 스티커 100명·스타벅스 아메리카노 20명",
-   "winners": 20,
-   "announcement": "2026-12-29",
-   "announcement_date": "2026-12-29",
-   "instagram_url": "https://www.instagram.com/p/DhCPlrZk0rG/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhCPlrZk0rG/"
   },
   {
    "title": "쌀먹 [남도형의 블루클럽] 포켓몬태그스타 3탄을 직접 해봤습니다! (~12/27)",
@@ -8669,6 +8933,18 @@
    "source_url": "https://www.instagram.com/p/DhCcYFZzKrr/"
   },
   {
+   "title": "쌀먹 [삼성웰스토리] 2026 올해의 디저트 댓글 이벤트 - 배달의민족 5천원 상품권 10명 (~12/27)",
+   "deadline": "2026-12-27",
+   "prize": "배달의민족 5천원 상품권 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-31",
+   "announcement_date": "2026-12-31",
+   "instagram_url": "https://www.instagram.com/p/DhFRipHCp7g/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFRipHCp7g/"
+  },
+  {
    "title": "쌀먹 [서울청년센터] 강동 [설문조사 참여 이벤트] 2027년, 우리 함께 만들어 볼까요? (~12/27)",
    "deadline": "2026-12-27",
    "prize": "가습기 10명",
@@ -8703,18 +8979,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DhCct-qE130/"
-  },
-  {
-   "title": "쌀먹 [오븐마루치킨] 크리스마스 밸런스게임 이벤트 (~12/27)",
-   "deadline": "2026-12-27",
-   "prize": "오븐마루치킨 5만원 상품권 10명",
-   "winners": 10,
-   "announcement": "2026-12-29",
-   "announcement_date": "2026-12-29",
-   "instagram_url": "https://www.instagram.com/p/DhB3O90yy8E/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhB3O90yy8E/"
   },
   {
    "title": "쌀먹 [유어로그] 2027년 건강 다짐 연말 선물 이벤트 (~12/27)",
@@ -8753,6 +9017,18 @@
    "source_url": "https://www.instagram.com/p/Dg6rhNBixKw/"
   },
   {
+   "title": "쌀먹 [한국에너지정보문화재단] 고효율노가리 25화 시청 댓글 이벤트 (~12/27)",
+   "deadline": "2026-12-27",
+   "prize": "CGV 기프트 카드 2만원 (총 10명 추첨)",
+   "winners": 10,
+   "announcement": "2026-12-30",
+   "announcement_date": "2026-12-30",
+   "instagram_url": "https://www.instagram.com/p/DhFYn-aGUzm/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFYn-aGUzm/"
+  },
+  {
    "title": "쌀먹 [한화비전 키퍼] 올해 고마웠던 직원에게 한 마디 댓글 이벤트 - 투썸 케이크 20명 (~12/27)",
    "deadline": "2026-12-27",
    "prize": "투썸플레이스 떠먹는 화이트 스초생 (20명)",
@@ -8775,6 +9051,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DhFHBk7D9yh/"
+  },
+  {
+   "title": "쌀먹 [헬스무브×림데이] 자기관리 루틴 댓글 이벤트 (~12/27)",
+   "deadline": "2026-12-27",
+   "prize": "림데이 레몬맛 본품 1BOX + 림데이 보틀 1EA (총 10명)",
+   "winners": 10,
+   "announcement": "2026-12-28",
+   "announcement_date": "2026-12-28",
+   "instagram_url": "https://www.instagram.com/p/DhC6eXXE-5a/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhC6eXXE-5a/"
   },
   {
    "title": "쌀먹 [호주마카다미아] 크리스마스 테이블 댓글 이벤트 (~12/27)",
@@ -8871,18 +9159,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/657938"
-  },
-  {
-   "title": "[국립자연휴양림관리소] 12월 퀴즈",
-   "deadline": "2026-12-28",
-   "prize": "휴양이 손수건·커피 기프티콘 50명",
-   "winners": 50,
-   "announcement": "2027-01-04 개별연락",
-   "announcement_date": "2027-01-04",
-   "instagram_url": "https://www.instagram.com/p/Dg9q7qYsZxt/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/677642"
   },
   {
    "title": "[극소수] 푸짐한 순살 안동찜닭 출시",
@@ -9005,6 +9281,18 @@
    "source_url": "https://www.suto.co.kr/cpevent/677285"
   },
   {
+   "title": "bapdodi-20261219-new-155 (크리스마스 EVENT) 좁은 공간에도 적용 가능한 프랜스포머 중문이 있다?! 🤖 | 2027 3연동 중문 트렌드🏠 #중문 #인테리어",
+   "deadline": "2026-12-28",
+   "prize": "미확인",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19251"
+  },
+  {
    "title": "freeticket-isibsam [isibsam_official] 칼마디케이 스틱 요구르트 맛 2박스",
    "deadline": "2026-12-28",
    "prize": "칼마디케이 스틱 요구르트 맛 2박스",
@@ -9015,6 +9303,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://freeticket.co.kr"
+  },
+  {
+   "title": "moapick-반도건설콘서트 [반도건설] 세계적인 보컬리스트 멜라니 아마로와 함께한 반도문화재단 콘서트",
+   "deadline": "2026-12-28",
+   "prize": "스타벅스 아이스 아메리카노 Tall 기프티콘 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-29",
+   "announcement_date": "2026-12-29",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1092/"
   },
   {
    "title": "moapick-서울광역자활 [서울광역자활센터] 바라보는 시선을 바꾸는 일, 사람중심 자활실천 이야기",
@@ -9065,6 +9365,30 @@
    "source_url": "https://www.instagram.com/p/DhE88zkAfu1/"
   },
   {
+   "title": "쌀먹 [스테이픽] 대전 날아오름 스테이 숙박권 이벤트 (~12/28)",
+   "deadline": "2026-12-28",
+   "prize": "대전 날아오름 스테이 숙박권 (랜덤 객실, 2027.1.10~2.4 월·화·수 숙박 가능)",
+   "winners": null,
+   "announcement": "2026-12-29",
+   "announcement_date": "2026-12-29",
+   "instagram_url": "https://www.instagram.com/p/DhFRhubEz67/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFRhubEz67/"
+  },
+  {
+   "title": "쌀먹 [영림] 3연동 중문 타입 선택 댓글 이벤트 (~12/28)",
+   "deadline": "2026-12-28",
+   "prize": "배스킨라빈스 버라이어티팩(6팩) (8명)",
+   "winners": 8,
+   "announcement": "2026-12-29",
+   "announcement_date": "2026-12-29",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=77ctT7ilILA",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=77ctT7ilILA"
+  },
+  {
    "title": "[대구 달구벌 수달 도달쑤] 달쑤 산타의 연말 대주접",
    "deadline": "2026-12-29",
    "prize": "커피 (15명)",
@@ -9075,6 +9399,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.suto.co.kr/cpevent/673442"
+  },
+  {
+   "title": "[대한항공] 2027, 더 넓은 세상을 향해! 인스타그램 팔로우 댓글 이벤트",
+   "deadline": "2026-12-29",
+   "prize": "도미노피자 무진장 슈프림 스테이크(오리지널) L + 핫윙 + 콜라 1.25L 100명",
+   "winners": 100,
+   "announcement": "2027-01-08",
+   "announcement_date": "2027-01-08",
+   "instagram_url": "https://www.instagram.com/p/DhHomn-jQlr/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://cafe.naver.com/f-e/cafes/31205851/articles/116244"
   },
   {
    "title": "[서울대학교 대학연대 지역인재양성 사업단] 자소서 폐지에 반나절 면접까지? 완전히 달라진 대기업 채용",
@@ -9099,6 +9435,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://event.bapdodi.cloud/event/18856"
+  },
+  {
+   "title": "bapdodi-20261219-insta-1060 🎄 12월 크리에이터 스튜디오 영도 월간 이벤트 🎄",
+   "deadline": "2026-12-29",
+   "prize": "미확인(상세 미표기)",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19480"
   },
   {
    "title": "freeticket-버추얼새만금 [버추얼 새만금] 초성 공간 이름 맞히기 스타벅스 e카드 교환권 1만원권",
@@ -9149,18 +9497,6 @@
    "source_url": "https://www.youtube.com/watch?v=vxmjSGQRQmg"
   },
   {
-   "title": "쌀먹 [한국철도공사 코레일] 코레일TV 구독자 이벤트 (~12/29)",
-   "deadline": "2026-12-29",
-   "prize": "GS25 모바일 상품권 5,000원권 (총 100명 추첨)",
-   "winners": 100,
-   "announcement": "2026-12-30",
-   "announcement_date": "2026-12-30",
-   "instagram_url": "https://www.instagram.com/p/Dg67nFOBfr_/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/Dg67nFOBfr_/"
-  },
-  {
    "title": "[국가아동권리보장원] 사연잇는사이 EP1 영상 응원 이벤트",
    "deadline": "2026-12-30",
    "prize": "올리브영 상품권 1만 원 (20명)·네이버페이 포인트 3천 원 (100명)",
@@ -9209,18 +9545,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/677863"
   },
   {
-   "title": "[창원가구] 목수와가구쟁이 12월 댓글 이벤트",
-   "deadline": "2026-12-30",
-   "prize": "네이버페이 모바일 상품권 5,000원 10명",
-   "winners": 10,
-   "announcement": "2026-12-31 개별 DM 안내",
-   "announcement_date": "2026-12-31",
-   "instagram_url": "https://www.instagram.com/p/DgZJSpCScCK/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/673169"
-  },
-  {
    "title": "[한솔 노피곰] 겨울방학 댓글 이벤트",
    "deadline": "2026-12-30",
    "prize": "네이버페이 1만원권 10명",
@@ -9255,6 +9579,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://event.bapdodi.cloud/event/18478"
+  },
+  {
+   "title": "hanpun-히든스트릿포켓몬카드 히든스트릿 포켓몬카드 연말 팔로우 이벤트",
+   "deadline": "2026-12-30",
+   "prize": "포켓몬카드 30주년 박스·잉어킹 스페셜 박스 등 (7명)",
+   "winners": 7,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/1ca9a80ed6.html"
   },
   {
    "title": "쌀먹 [APA 김유철 KIMYOOCHUL] [구독&댓글 이벤트] 듀프리 제습함 증정 25년 차 사진가의 카메라 관리법｜듀프리 제습함 리뷰",
@@ -9303,6 +9639,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=zuJxU3xO_7g",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=zuJxU3xO_7g"
+  },
+  {
+   "title": "쌀먹 [기술사TV] 선한 댓글 이벤트 커피 쿠폰 증정 (~12/30)",
+   "deadline": "2026-12-30",
+   "prize": "커피 쿠폰 (10명)",
+   "winners": 10,
+   "announcement": "2026-12-31",
+   "announcement_date": "2026-12-31",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=4bkTvTKmPjQ",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=4bkTvTKmPjQ"
   },
   {
    "title": "쌀먹 [낭만육아 신다은] 아들한테 버림받고 하는 나홀로 제작발표회 [구독자 선물] (~12/30)",
@@ -9713,18 +10061,6 @@
    "source_url": "https://www.suto.co.kr/cpevent/676866"
   },
   {
-   "title": "[브릿지미디어] BRIDGE 인스타그램 팔로워 이벤트",
-   "deadline": "2026-12-31",
-   "prize": "올리브영 3만원 상품권 1명·락토핏 골드 2명·아임비타 멀티비타민 이뮨샷 5개입 3명·스타벅스 5천원 쿠폰 15명 (21명)",
-   "winners": 21,
-   "announcement": null,
-   "announcement_date": null,
-   "instagram_url": "https://www.instagram.com/p/DgwUi7fJu_1/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.suto.co.kr/cpevent/676250"
-  },
-  {
    "title": "[서천군] 눈 속 캐릭터 맞히고 배민상품권 받자",
    "deadline": "2026-12-31",
    "prize": "배달의민족 상품권 5천원권 40명",
@@ -9965,6 +10301,18 @@
    "source_url": "https://freeticket.co.kr"
   },
   {
+   "title": "freeticket-김정환홍삼 [김정환홍삼] 배도라지 본품 고급 보자기 세트",
+   "deadline": "2026-12-31",
+   "prize": "배도라지 본품 고급 보자기 세트",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
    "title": "freeticket-메차간지 [메차간지] 메차간지 전 과정 평생 무료 이용권",
    "deadline": "2026-12-31",
    "prize": "메차간지 전 과정 평생 무료 이용권",
@@ -9977,9 +10325,33 @@
    "source_url": "https://freeticket.co.kr"
   },
   {
+   "title": "freeticket-산청국밥 [산청국밥] 국밥 최대 200그릇",
+   "deadline": "2026-12-31",
+   "prize": "국밥 최대 200그릇",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
    "title": "freeticket-어리틀빗 [어리틀빗] 폴리쉬오일 38,000원",
    "deadline": "2026-12-31",
    "prize": "폴리쉬오일 38,000원",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://freeticket.co.kr"
+  },
+  {
+   "title": "freeticket-짱구볼식기 [주최 미상] 짱구 볼식기 2개 세트 등 굿즈 택 1",
+   "deadline": "2026-12-31",
+   "prize": "짱구 볼식기 2개 세트 등 굿즈 택 1",
    "winners": null,
    "announcement": null,
    "announcement_date": null,
@@ -10013,6 +10385,18 @@
    "source_url": "https://hanpun.xyz/e/51177612cd.html"
   },
   {
+   "title": "hanpun-스파오팔로워9만 스파오 팔로워 9만 감사 이벤트",
+   "deadline": "2026-12-31",
+   "prize": "스파오 상·하의 풀코디 (5명)",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/72be219fe8.html"
+  },
+  {
    "title": "hanpun-시크릿데이연말인사 [시크릿데이] 연말 인사 댓글",
    "deadline": "2026-12-31",
    "prize": "시크릿데이 생리대 1년치(인원 미표기)",
@@ -10037,16 +10421,16 @@
    "source_url": "https://hanpun.xyz/e/d4bc6962c0.html"
   },
   {
-   "title": "hanpun-크리넥스키친타월체험 [크리넥스] 더 마스터 키친타월 체험 댓글",
+   "title": "hanpun-코블스포츠전시제품나눔 코블스포츠 전시제품 나눔 이벤트",
    "deadline": "2026-12-31",
-   "prize": "크리넥스 더 마스터 키친타월 100명",
-   "winners": 100,
-   "announcement": "2027-01-08",
-   "announcement_date": "2027-01-08",
+   "prize": "가민 전시제품 총 28개",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
    "instagram_url": null,
    "youtube_url": null,
    "google_form_url": null,
-   "source_url": "https://hanpun.xyz/e/a3f5a2b3fb.html"
+   "source_url": "https://hanpun.xyz/e/6ccd33072b.html"
   },
   {
    "title": "hanpun-파파존스스토리스티커 연말 기념 크리스마스 + 겨울 인스타 스토리 꾸미기 스티커 모음.zip (+피자 무료 쿠폰 EVENT)",
@@ -10071,6 +10455,54 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://hanpun.xyz/e/17e3dd326d.html"
+  },
+  {
+   "title": "hanpun-해태제과오예스위시케이크 [해태제과] 오예스 BIG 위시케이크 축하 댓글",
+   "deadline": "2026-12-31",
+   "prize": "오예스 BIG 위시케이크 (1개입x8개) (5명) · 오예스 보조배터리 (3명)",
+   "winners": 3,
+   "announcement": "2027-01-06 방식 미표기, dup_check CLEAR exit 0·장부 동일 건 없음",
+   "announcement_date": "2027-01-06",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/7e71e2fae6.html"
+  },
+  {
+   "title": "moapick-유한킴벌리설문 [유한킴벌리] 2026년 연말 SNS 설문조사",
+   "deadline": "2026-12-31",
+   "prize": "투썸플레이스 아메리카노 (30명)",
+   "winners": 30,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1079/"
+  },
+  {
+   "title": "moapick-하나카드트래블로그 [하나카드] 트래블로그 해외 결제 10% 적립된다고?",
+   "deadline": "2026-12-31",
+   "prize": "갤럭시 Z 폴드8 등 7종 (인원 미정)",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1122/"
+  },
+  {
+   "title": "쌀먹 [AK KOREA] 연말 감사 메시지 댓글 이벤트 - 수세미/메가커피 15명 (~12/31)",
+   "deadline": "2026-12-31",
+   "prize": "실리콘 수세미 2입 (10명), 메가커피 아이스 아메리카노 기프티콘 (5명)",
+   "winners": 5,
+   "announcement": "2027-01-04",
+   "announcement_date": "2027-01-04",
+   "instagram_url": "https://www.instagram.com/p/DhFYozKN3J6/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFYozKN3J6/"
   },
   {
    "title": "쌀먹 [Cheese from the USA] CHEESE TREE 연말 댓글 이벤트 (~12/31)",
@@ -10181,6 +10613,18 @@
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B26120234&detailCategory=CATE_community892"
   },
   {
+   "title": "쌀먹 [강원랜드] 사랑도 베팅이 되나요? EP.2 매칭 예측 댓글 이벤트 (~12/31)",
+   "deadline": "2026-12-31",
+   "prize": "롯데리아 모바일 금액권 1만원 (5인)",
+   "winners": null,
+   "announcement": "2027-01-06",
+   "announcement_date": "2027-01-06",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=C7ygVlndDYY",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=C7ygVlndDYY"
+  },
+  {
    "title": "쌀먹 [그레인온] 연말 어워즈 댓글 이벤트 (~12/31)",
    "deadline": "2026-12-31",
    "prize": "투썸플레이스 스초생 모바일 기프티콘 (총 30명) [마감] 2026.12.31 [당첨 발표] 랜덤 추첨 (별도 안내) [참여 방법] 1) 그레인온 공식 인스타그램(@grainon_ (이후 생략 — 텍스트 조회본 Description이 여기서 잘림)",
@@ -10191,6 +10635,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B261201186&detailPageCount=3&detailCategory=CATE_community892"
+  },
+  {
+   "title": "쌀먹 [느루탐사대] 보이스피싱, 이제 딸 목소리까지 AI로 — 오늘 5분이면 거는 무료 잠금 3가지 (~12/31)",
+   "deadline": "2026-12-31",
+   "prize": "치킨 기프티콘 1명. 댓글 추첨기로 무작위 추첨 - 발표: 2027년 1월 2일 고정 댓글(연락 방법도 그때 안내). 당첨자는 발표 뒤 7일 안에 …",
+   "winners": 1,
+   "announcement": "2027-01-02",
+   "announcement_date": "2027-01-02",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=RKZF6nzEc8Y",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=RKZF6nzEc8Y"
   },
   {
    "title": "쌀먹 [대교 차이홍 김포교육국] 12월 겨울방학 특별 모집 상담 이벤트 (~12/31)",
@@ -10217,16 +10673,16 @@
    "source_url": "https://www.instagram.com/p/DhAD44ov_Qg/"
   },
   {
-   "title": "쌀먹 [브라더 코리아] 2026년의 나를 한 단어로 표현한다면? 댓글 이벤트 (~12/31)",
+   "title": "쌀먹 [밍곰데스크] 연말 구독자 키보드 나눔 이벤트 (~12/31)",
    "deadline": "2026-12-31",
-   "prize": "네이버페이 포인트 5,000원 총 10명",
-   "winners": 10,
-   "announcement": "2027-01-07 개별 DM",
-   "announcement_date": "2027-01-07",
-   "instagram_url": "https://www.instagram.com/p/DhFOYSeG9ND/",
-   "youtube_url": null,
+   "prize": "프리플로우 키보드 3종 중 택1 1대 (총 1명)",
+   "winners": 1,
+   "announcement": "2027-01-01",
+   "announcement_date": "2027-01-01",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=ENXDG2BHflU",
    "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhFOYSeG9ND/"
+   "source_url": "https://www.youtube.com/watch?v=ENXDG2BHflU"
   },
   {
    "title": "쌀먹 [서동주의 또.도.동] 도미나스 P-토닝 기미앰플 구독자 이벤트 (~12/31)",
@@ -10265,6 +10721,18 @@
    "source_url": "https://www.youtube.com/watch?v=XR90i8DALGE"
   },
   {
+   "title": "쌀먹 [역사 보나쌤] 천안 역사 여행 독립운동가 퀴즈 구독자 이벤트 (~12/31)",
+   "deadline": "2026-12-31",
+   "prize": "천안 호두과자 (추첨 3명)",
+   "winners": 3,
+   "announcement": "2027-01-01",
+   "announcement_date": "2027-01-01",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=JnUliorC0Aw",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=JnUliorC0Aw"
+  },
+  {
    "title": "쌀먹 [영남이공대학교] 교수 아이돌 '지각생' MV 입덕 순간 제보 이벤트 (~12/31)",
    "deadline": "2026-12-31",
    "prize": "편의점 상품권 5천원 10명",
@@ -10299,18 +10767,6 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DgycfiSgOt4/"
-  },
-  {
-   "title": "쌀먹 [오엘라] 초성 퀴즈 맞히고 스타벅스 기프트카드 받기 (~12/31)",
-   "deadline": "2026-12-31",
-   "prize": "스타벅스 기프트카드 1만원 10명",
-   "winners": 10,
-   "announcement": "2027-01-08",
-   "announcement_date": "2027-01-08",
-   "instagram_url": "https://www.instagram.com/p/DhExXi2m5vd/",
-   "youtube_url": null,
-   "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhExXi2m5vd/"
   },
   {
    "title": "쌀먹 [오토리스너 이대리] 구독자 1,000명 되면 치킨 5마리 쏩니다 | 12월 31일까지, 이 영상 댓글에서 추첨합니다 참여 방법은 구독 + 댓글",
@@ -10397,16 +10853,28 @@
    "source_url": "https://www.youtube.com/watch?v=Gk5RGtxbUKY"
   },
   {
-   "title": "쌀먹 [티라트래블] 크리스마스 선물 추첨 이벤트 (~12/31)",
+   "title": "쌀먹 [쿠지머신] 1주년 감사제 팔로우·댓글 이벤트 - 포켓몬카드/이치방쿠지 피규어 (~12/31)",
    "deadline": "2026-12-31",
-   "prize": "여행상품 5만원 할인권 10명·스타벅스 아메리카노 20명 총 30명",
-   "winners": 30,
-   "announcement": "2027-01-05",
-   "announcement_date": "2027-01-05",
-   "instagram_url": "https://www.instagram.com/p/DhCKx3rEh1k/",
+   "prize": "포켓몬카드 30th CELEBRATION 한글판",
+   "winners": null,
+   "announcement": "2026-12-31 추첨 예정",
+   "announcement_date": "2026-12-31",
+   "instagram_url": "https://www.instagram.com/p/DhFrlB7kt_k/",
    "youtube_url": null,
    "google_form_url": null,
-   "source_url": "https://www.instagram.com/p/DhCKx3rEh1k/"
+   "source_url": "https://www.instagram.com/p/DhFrlB7kt_k/"
+  },
+  {
+   "title": "쌀먹 [크리넥스] 더 마스터 키친타월 체험 댓글 이벤트 - 키친타월 100명 (~12/31)",
+   "deadline": "2026-12-31",
+   "prize": "크리넥스 더 마스터 키친타월 (100명)",
+   "winners": 100,
+   "announcement": "2027-01-08",
+   "announcement_date": "2027-01-08",
+   "instagram_url": "https://www.instagram.com/p/DhCKXqtSjOc/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhCKXqtSjOc/"
   },
   {
    "title": "쌀먹 [티처빌] [구독 이벤트] Goodbye 2026! 한 해 동안 수고한 선생님들께 (~12/31)",
@@ -10493,6 +10961,18 @@
    "source_url": "https://freeticket.co.kr"
   },
   {
+   "title": "hanpun-삐끗골프벙커탈출 [삐끗골프] 벙커탈출 대결 댓글",
+   "deadline": "2027-01-01",
+   "prize": "메가커피 2잔 세트 (3명)",
+   "winners": 3,
+   "announcement": "2027-01-01 쇼츠 영상, dup_check CLEAR",
+   "announcement_date": "2027-01-01",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/a2b8b6c223.html"
+  },
+  {
    "title": "hanpun-역사보나쌤호두과자 댓글 맞추면 호두과자 증정🎁 천안 역사 여행 & 독립운동가 퀴즈",
    "deadline": "2027-01-01",
    "prize": "천안 호두과자 3명",
@@ -10505,6 +10985,18 @@
    "source_url": "https://hanpun.xyz/e/71894dee50.html"
   },
   {
+   "title": "hanpun-한림겨울건강주의보OX [🎁EVENT] 한림 겨울 건강주의보! OX 퀴즈 이벤트",
+   "deadline": "2027-01-01",
+   "prize": "메가MGC커피 아이스 아메리카노 (50명)",
+   "winners": 50,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/205dc10ab6.html"
+  },
+  {
    "title": "쌀먹 [뮤어 MUER] 씽크웨이 토체프 V3 CP 키보드 구독자 나눔 이벤트 (~01/01)",
    "deadline": "2027-01-01",
    "prize": "씽크웨이 토체프 V3 CP 콘페이토",
@@ -10515,6 +11007,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=mSNYiOu21PI",
    "google_form_url": null,
    "source_url": "https://ssalmuk.com/community/CATE_community225/detail?code=B261207160&detailCategory=CATE_community892"
+  },
+  {
+   "title": "쌀먹 [한림대학교의료원] 2027 건강습관 빙고 댓글 이벤트 - 메가커피 50명 (~01/01)",
+   "deadline": "2027-01-01",
+   "prize": "메가MGC커피 아이스 아메리카노 (50명)",
+   "winners": 50,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": "https://www.instagram.com/p/DhFKxzuifkK/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFKxzuifkK/"
   },
   {
    "title": "쌀먹 [로랑] 2026년 연말 구독자 이벤트 메탈카드봇W 이그닉스 다크에디션 (~01/02)",
@@ -10601,6 +11105,30 @@
    "source_url": "https://www.suto.co.kr/cpevent/675086"
   },
   {
+   "title": "hanpun-미스터사운드오디오어워즈 [댓글 이벤트] 2026 미스터사운드 오디오 어워즈",
+   "deadline": "2027-01-03",
+   "prize": "JBL CLIP 5 (1명) · JBL GO 5 (1명) · 투썸플레이스 커피 기프티콘 (5명)",
+   "winners": 5,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/e270363083.html"
+  },
+  {
+   "title": "hanpun-하이트제로연말파티메뉴 [하이트제로] 연말 파티 메뉴 댓글",
+   "deadline": "2027-01-03",
+   "prize": "하이트제로 0.00 1 BOX (10명)",
+   "winners": 10,
+   "announcement": "2027-01-08 방식 미표기, dup_check CLEAR exit 0·장부 동일 건 없음",
+   "announcement_date": "2027-01-08",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://hanpun.xyz/e/c5df7094d1.html"
+  },
+  {
    "title": "쌀먹 [SNS/댓글]특가토이 포켓몬 30주년 카드 박스 팔로우 이벤트 (~1/3)",
    "deadline": "2027-01-03",
    "prize": "포켓몬 30주년 카드 박스 구성제품 약 7만원 상당 (1명)",
@@ -10623,6 +11151,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://www.instagram.com/p/DhEAmBan_zw/"
+  },
+  {
+   "title": "쌀먹 [미스터사운드] [댓글 이벤트] 2026 미스터사운드 오디오 어워즈 (~01/03)",
+   "deadline": "2027-01-03",
+   "prize": "1등 JBL CLIP 5 (1명)",
+   "winners": 1,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=AgILcRBPdB0",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=AgILcRBPdB0"
   },
   {
    "title": "쌀먹 [뽀꾸빠] 구독자 이벤트 뽑고! 쿠지하고! 빠져들고! 뽀꾸빠의 오타쿠 일본여행 | 도쿄 1일차 EP.01 (~01/03)",
@@ -10769,6 +11309,42 @@
    "source_url": "https://www.suto.co.kr/cpevent/675080"
   },
   {
+   "title": "bapdodi-기정인터내셔날드리퍼 [기정인터내셔날] 쉘브루 JUNE 드리퍼 출시 댓글 이벤트",
+   "deadline": "2027-01-08",
+   "prize": "아벤시 웨이브 블랙 스몰 서버 추첨 3명",
+   "winners": 3,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://youtu.be/NrUZ_1cIqqM",
+   "google_form_url": null,
+   "source_url": "https://youtu.be/NrUZ_1cIqqM"
+  },
+  {
+   "title": "moapick-현대자동차싼타페 [현대자동차] The new SANTA FE 유용함으로 일상을 새롭게",
+   "deadline": "2027-01-08",
+   "prize": "올리브영 모바일상품권 3만원 (3명)",
+   "winners": 3,
+   "announcement": "2027-01-15",
+   "announcement_date": "2027-01-15",
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://moapick24.com/e/ev1074/"
+  },
+  {
+   "title": "쌀먹 [한국원자력협력재단] 누리모아 뉴스레터 100호 기념 이벤트 (~1/8)",
+   "deadline": "2027-01-08",
+   "prize": "EVENT1 우수작 선정 선물",
+   "winners": null,
+   "announcement": "2027-01-15",
+   "announcement_date": "2027-01-15",
+   "instagram_url": "https://www.instagram.com/p/DhEjTaOiQji/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhEjTaOiQji/"
+  },
+  {
    "title": "[현대자동차그룹] 기프트카 PLAY ON 영상 시청 이벤트",
    "deadline": "2027-01-10",
    "prize": "올리브영 1만원권 기프티콘",
@@ -10877,6 +11453,18 @@
    "source_url": "https://www.suto.co.kr/cpevent/677744"
   },
   {
+   "title": "유벤트 [교보문고] (백팩 증정) 에겐은 오해예요 오토바이 타는 테토녀 성해나 작가의 영감 OOTD (~2027-01-15)",
+   "deadline": "2027-01-15",
+   "prize": "앤더슨벨 URBAN NYLON CHAIN BACKPACK (5명)",
+   "winners": 5,
+   "announcement": "2027-01-20",
+   "announcement_date": "2027-01-20",
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=WulK0q8mJUI",
+   "google_form_url": null,
+   "source_url": "https://www.youtube.com/watch?v=WulK0q8mJUI"
+  },
+  {
    "title": "쌀먹 [인생미술관] [댓글이벤트]요즘 대세 개그맨 김원효가 단톡방으로 수익을 내는 방법을 알려준다 이렇게 돈버는 방법이 있었다니… (~01/16)",
    "deadline": "2027-01-16",
    "prize": "족발신선생 2만원권 10명",
@@ -10887,6 +11475,18 @@
    "youtube_url": "https://www.youtube.com/watch?v=AsT9ynBh6Ow",
    "google_form_url": null,
    "source_url": "https://www.youtube.com/watch?v=AsT9ynBh6Ow"
+  },
+  {
+   "title": "쌀먹 [툴킹] 이래서 국민 가위라고 불리나 봅니다! 5만대나 판매된 나리온 충전가위 (~01/18)",
+   "deadline": "2027-01-18",
+   "prize": "나리온 전기 충전 전동 전지가위 40mm (2명)",
+   "winners": 2,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": "https://www.youtube.com/watch?v=o6LpWDil4RQ",
+   "google_form_url": "https://forms.gle/i4dqcAMP2x5hEhtq7",
+   "source_url": "https://www.youtube.com/watch?v=o6LpWDil4RQ"
   },
   {
    "title": "프리티켓 #263 [손하윤] 샤넬 루쥬 코코 밤 등 경품",
@@ -10985,6 +11585,18 @@
    "source_url": "https://www.youtube.com/watch?v=T4TqVNJmXpc"
   },
   {
+   "title": "쌀먹 더앤리조트 × PARATA AIR 신년 고객 감사 페스티벌 (~2/14)",
+   "deadline": "2027-02-14",
+   "prize": "1등 상하이 왕복 항공권 2매(1명), 3등 패밀리 스위트 주중 숙박권(2명), 4등 가든온 야외 온천 1인 이용권(10명), 5등 레스토랑 파인 조식 1인 이용권(10명)",
+   "winners": 10,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": "https://www.instagram.com/p/DhFeJ9tkzbc/",
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://www.instagram.com/p/DhFeJ9tkzbc/"
+  },
+  {
    "title": "bapdodi-20261218-1710-3373 [동대문디자인프라자뮤지엄] 달콤함을 넘어, 즐거움 이상의 전시 <....",
    "deadline": "2027-02-21",
    "prize": "공식 페이지에서 확인(전시초대 추정)",
@@ -10995,6 +11607,18 @@
    "youtube_url": null,
    "google_form_url": null,
    "source_url": "https://event.bapdodi.cloud/event/18989"
+  },
+  {
+   "title": "bapdodi-20261219-new-107 #올리브오일 #이벤트있어요🫒 댓글에 “💚“ 남겨주시면 추첨해서 올리브오일 선물 보내드릴게요 ✔️르반테 올리브오일 드셔보고...",
+   "deadline": "2027-04-18",
+   "prize": "르반테 올리브오일",
+   "winners": null,
+   "announcement": null,
+   "announcement_date": null,
+   "instagram_url": null,
+   "youtube_url": null,
+   "google_form_url": null,
+   "source_url": "https://event.bapdodi.cloud/event/19352"
   },
   {
    "title": "쌀먹 카즈픽 깜짝 댓글 EVENT - 받고 싶은 차량용품 선물 (~12/14)",
